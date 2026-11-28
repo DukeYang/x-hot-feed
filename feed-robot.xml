@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sat, 28 Nov 2026 23:46:17 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sat, 28 Nov 2026 23:48:48 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] Robots&#x27; Last Exam 发布：卸下身体限制时最好做成 16 项中的 5 项，装上仿真双臂本体后 9 个模型全部零分</title><link>https://robots-last-exam.com/</link><guid isPermaLink="true">https://robots-last-exam.com/</guid><category>机器人</category><author>每日简报</author><pubDate>Sun, 29 Nov 2026 00:00:50 +0000</pubDate><description><![CDATA[<p>11 月 28 日，评测项目 Robots&#x27; Last Exam（RLE）正式对外发布。项目把做奶茶、打咖啡、收银扫码等真实工作流程放进仿真职场，不给分步指令，只验收最终交付。官网展示首批 10 个真实工作场景，并向社区开放共建。首轮公开成绩覆盖 8 个场景、16 项完整工作流，同一批模型分两种模式考试。<br>
 在“Agent 模式”下，模型不受机械臂关节和底盘限制，直接控制两只独立悬浮夹爪和可移动相机。据评测报道，未经针对 RLE 微调的 Claude Fable 5.2 完成 16 项中的 5 项（成功率 31.25%），Claude Opus 5.5 完成 2 项，GPT-6.2 Astra 完成 1 项。报道还写到，Fable 5.2 在已统计的运行中，平均每个完整工作流约耗时 5 小时，消耗约 5400 万输入 token、约 85 万输出 token。<br>
 一旦改成“Embodied 模式”，把同样 9 个模型装进仿真中的移动双臂机器人 Astribot S1，要求在真实关节约束下完成同样 16 项任务，包括 Fable 5.2 和 GPT-6.2 Astra 在内，全部一项都没有做成（0%）。需要说清楚：这是仿真评测，不是店铺里的真机上岗考试。项目组另外用 ARX 双臂机器人，在倒水、擦白板、提垃圾袋三项任务上做了仿真与真机对照，报道称把同一套策略迁到真机后整体成功率为 85.6%，三项真机成功率均略低于仿真，差距在 8 到 13 个百分点。公开材料没有列出全部 9 个模型的完整名单，主办团队的具体构成也尚未在报道中写清。<br>
