@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Tue, 01 Dec 2026 23:43:14 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Tue, 01 Dec 2026 23:43:18 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] 科技部发布《智能机器人研发伦理指引》：要求人类主导、身份可识别，并给情感交互划了边界</title><link>https://www.most.gov.cn/kjbgz/202611/t20261130_197735.html</link><guid isPermaLink="true">https://www.most.gov.cn/kjbgz/202611/t20261130_197735.html</guid><category>机器人</category><author>每日简报</author><pubDate>Wed, 02 Dec 2026 00:01:05 +0000</pubDate><description><![CDATA[<p>11 月 30 日，科技部发布由国家科技伦理委员会人工智能伦理分委员会编制的《智能机器人研发伦理指引》，供相关科研机构和科研人员参考。新华社报道，指引厘清了智能机器人、具身智能和人—机器人交互等概念，并明确五项基本原则：以人为本、增进福祉；安全可控、人类监督；隐私保护、最小必要；公平公正、普惠包容；责任担当、失责可溯。</p>
 <p>具体要求上，指引提出：智能机器人应设置易于识别的身份标识，以显著方式表明其身份，不得隐瞒非人类属性或刻意模仿人类身份导致误认；研发应坚持人类主导，确保系统始终处于人类有效监督、授权与可中止控制之下，并建立人工干预与控制权切换机制。面向儿童、老年人、残疾人等脆弱群体的研发，须开展专项风险评估与保护性设计；涉及情感交互、长期陪伴的，应评估情感依恋、关系依赖和退出困难风险，设置交互退出与关系终止机制，不得以延长使用时长或增强情感依恋作为优化目标。对具备持续学习与行为策略自适应等高自主性具身智能特征的系统，还应设置专门的人类监督机制，明确自主决策与人工监督的权限边界。这是研发参考指引，不是已经配套处罚条款的强制法规，也没有对具体产品给出认证或禁售清单。</p>
 <p>选题角度：出口管制管的是“什么东西可以出境”，伦理指引管的是“机器人能不能被当成一个人来做”。消费级陪伴和导购机器人如果按这份文件来写产品，首先要交代的不是更像人，而是怎么标明身份、怎么退出、谁能按下停止。<br>
