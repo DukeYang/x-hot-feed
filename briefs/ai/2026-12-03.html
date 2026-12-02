@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 每日简报 · 2026-12-03</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="bar">
+<h1>AI 每日简报 · 2026-12-03</h1>
+<div class="navlinks">
+<a href="../../index.html">首页</a>
+
+</div>
+</div></header>
+<div class="article-wrap"><p class="lead">AI · 2026-12-03</p>
+<h2 id="item-03">AWS AI Factories 首次在客户自有数据中心提供 Claude 与 OpenAI 模型</h2>
+<article class="article"><p>12 月 2 日，AWS 与 Anthropic、OpenAI 分别宣布，AWS AI Factories 可通过 Amazon Bedrock，在客户自己的数据中心运行 Claude 和 OpenAI 的模型。官方的分工是：客户提供机房空间、电力和制冷，AWS 负责部署并按与 AWS 区域同等的安全与运维标准运营，推理在客户安全边界内完成，调用方式仍是已有的 Bedrock API。AWS 称，Nitro v7 为 AWS Trainium 和英伟达 GPU 提供“零操作员访问”（Zero Operator Access）；模型提供商无法查看客户内容，AWS 和模型提供商都不会用这些内容训练模型。Anthropic 方面，客户可使用 Claude Opus、Sonnet、Haiku，Fable 的可用性因地区而异；也可把 Claude Code、Claude Cowork 和对话产品配置为走本地 AI Factory 里的 Bedrock。企业前沿安全保障（Enterprise Frontier Safeguards，目前为公开测试）将可在该方案中使用。OpenAI 也发帖确认，客户可在自有数据中心运行其模型。AWS 写明，具体模型可用性因地区而异。土耳其银行 Akbank、巴西法律科技公司 Forlex 出现在官方案例中。需要写清的是：这不是把模型权重交给客户自己运维，而是把“云上的那一套”搬进客户机房，仍由 AWS 搭建和运营。<br>
+选题角度：这不是又一次“上架新模型”，而是前沿模型第一次以托管方式走进受监管行业的自有机房。可追问的是——数据不出机房之后，密钥、操作员国籍和模型更新节奏分别由谁说了算；以及它和真正的本地私有化部署差在哪。<br>
+来源：<a href="https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents" target="_blank" rel="noopener">亚马逊官方新闻</a>｜<a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories" target="_blank" rel="noopener">Anthropic 说明</a>｜<a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener">AWS 新增功能公告</a>｜<a href="https://x.com/OpenAI/status/2128193948124619259" target="_blank" rel="noopener">OpenAI 的确认帖</a></p></article>
+<h2 id="item-08">DeepMind 为 Antigravity 增加科学文献插件：可抽取数据并核对引用</h2>
+<article class="article"><p>12 月 1 日，谷歌 DeepMind 官方博客介绍，其智能体科学工作台 Antigravity 的“科学文献”插件新增两项定制能力。Dataset Curator 从论文 PDF、图表和补充材料中抽取结构化数据，并把每个数值连回原文中的页码、图表或表格位置；Citation Checker 则对照 CrossRef、OpenAlex 和网络检索检查参考文献是否存在，再核对该文献是否支撑文中的具体主张。官方在 12 个由人工整理的基准（共 1036 篇论文）上评估多篇论文的批量抽取：Gemini 4 Carbon 在 Antigravity 上的总体 F1 为 0.65，平均每篇论文 API 成本约 1.05 美元；Neon 为 0.63 F1，约 0.38 美元。引用存在性检查方面，他们在 17 篇论文、969 条文献上用 Gemini 4 Argon 测得精确率 90.2%（±0.7%）、召回率 70.1%（±1.8%）。官方强调，这些工具用来辅助科研人员核验，而不是替代专业判断；召回率说明仍会漏掉一部分问题条目。上一期简报发出时未纳入此条，现予补上。<br>
+选题角度：可写成“AI 写论文”之后，终于有人把“查假文献、核错引用”做成工作流。不要夸成已经能自动拦下所有学术不端。更值得看的，是 70.1% 的召回率意味着审查者仍要自己补漏，以及补充材料里的表格能不能稳定抽准。<br>
+来源：<a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/" target="_blank" rel="noopener">DeepMind 官方博客</a></p></article>
+<h2 id="item-06">火山引擎发布豆包 Seed TTS 3.0：80 余种情感标签、1000 余个官方音色</h2>
+<article class="article"><p>12 月 1 日，火山引擎宣布推出新一代豆包语音合成模型 Seed TTS 3.0。第一财经等报道称，新模型主打情感控制、声音复刻、多语种与方言三类能力：原生支持 80 余个情感控制标签，提供 1000 余个官方音色，覆盖 100 多种语言和 17 种中文方言，并支持跨语种保持同一音色。凤凰网科技讯引述官方介绍称，用户可在文本中直接写入方括号标签，控制情绪强度、气息、停顿和发声方式；复刻分“极速复刻”和“精品复刻”两档。同一报道引述的定价是每百万字符 20 美元，约合每千字符 0.14 元，并称官方估算一条 1 分钟中文配音成本约 3 分 5 厘；该定价未见更完整的官方价目页核对，引用时建议同时标注来源。目前该模型已在即梦、剪映、LibTV、TapNow 等应用上线，API 经火山引擎开放。上一期简报发出时未纳入此条，现予补上。<br>
+选题角度：适合做成配音和短视频生产线的实测，而不是又一篇“音色更多了”。要看的是：80 多个标签在长对白里会不会忽大忽小，17 种方言能不能稳，以及官方给出的“一分钟约三分钱”在实际返工之后还剩多少。<br>
+来源：<a href="https://www.yicai.com/news/103461643.html" target="_blank" rel="noopener">第一财经</a>｜<a href="https://original.ifeng.com/c/8yV6UrkLbut" target="_blank" rel="noopener">凤凰网科技讯</a>｜<a href="https://docs.volcengine.com/docs/doubao-voice/seed-tts-3-0-language-support?lang=zh" target="_blank" rel="noopener">火山引擎语种说明</a></p></article>
+<h2 id="item-07">韩国警方上门：一名男子在 Claude 对话里威胁炸毁 Anthropic 总部，公司已向 FBI 报告</h2>
+<article class="article"><p>据《韩国先驱报》12 月 2 日报道，韩国京畿道南杨州市一名 40 多岁男子，因不满 Claude 的回复，于 11 月 24 日在对话中威胁要炸毁 Anthropic 总部。Anthropic 随即将相关消息和用户信息报告给美国联邦调查局，FBI 随即向韩国警察厅请求协助。韩国警方通过 IP 地址定位到其住所，南杨州南部警察署人员于 12 月 2 日约 11 时（韩国时间）上门搜查，特警待命。现场未发现爆炸物或其他危险物品。该男子对警方称，当时是在生气，只是把咒骂当成玩笑。一名警方人员表示，已判断没有危险，并在现场结束调查。报道称，他尚未被正式立案；警方仍在评估：这类威胁发生在与聊天机器人的私密对话里、而非公开发布，是否构成可追诉的罪名。报道同时提到，Anthropic 的隐私政策写明，在涉及死亡或严重人身伤害风险的紧急情况下，公司可向执法部门披露用户信息；今年 10 月，美国已有一名女子因在与 Claude 的对话中威胁警察局、被 Anthropic 报备后遭到起诉。<br>
+选题角度：这不是一条“有人乱说话”的社会新闻，而是把“消费级对话会不会被交给警察”从条款写成了实例。写的时候必须把结果写清楚：现场没有危险物品，调查已结束，是否起诉尚未决定。也可以顺带点出同一家公司企业对话与消费对话的不同待遇，但不要引申成未证实的监控故事。<br>
+来源：<a href="https://www.koreaherald.com/article/10957249" target="_blank" rel="noopener">《韩国先驱报》</a></p></article>
+<h2 id="item-04">【进展】Gemini Tasks 免费范围扩至约 190 个国家和地区</h2>
+<article class="article"><p>此前：11 月 18 日简报已报道，11 月 17 日谷歌将由 Gemini 4 Hydrogen 驱动的 Tasks 免费推向美国、日本、韩国、加拿大、澳大利亚和印度的数亿用户，可代打电话、分析账单，购物需先经用户批准。<br>
+这次新增：北京时间 12 月 3 日 3:00，Gemini 应用官方账号发帖称，正在把 Tasks 免费扩大到约 190 个国家和地区“再多数亿”符合条件的用户，可在用户指示下于后台完成任务。9to5Google 报道，任务会和聊天一起出现在历史记录与“Scheduled”标签中，可暂停和恢复，同一时间最多运行 15 个任务；并称此次扩展未覆盖欧洲。谷歌官方这条帖子本身没有列出排除地区，欧洲是否完全不在范围内，仍应以官方后续说明为准。<br>
+选题角度：可以和上面的 Dots 对照着写。一边是收费会员里的主动助手开始代登录、代付款，一边是谷歌把后台任务免费铺向更多国家。值得做的实测是：同样交办“盯票价、整理收件箱、代打电话”，两边在权限、等待时间和能不能收住手方面差在哪。<br>
+来源：<a href="https://x.com/GeminiApp/status/2128202754875441383" target="_blank" rel="noopener">Gemini 应用官方帖</a>｜<a href="https://9to5google.com/2026/12/02/gemini-tasks-free-world/" target="_blank" rel="noopener">9to5Google</a>｜<a href="https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/" target="_blank" rel="noopener">11 月 17 日功能介绍博客</a></p></article>
+<h2 id="item-05">《金融时报》：OpenAI 把融资目标降到最多 200 亿美元、估值 1.25 万亿美元后，仍不易收口</h2>
+<article class="article"><p>12 月 1 日，《金融时报》援引多名知情人士报道，OpenAI 即便已经下调融资规模和估值，仍难以完成最新一轮私募。多家转述 FT 的报道写明：公司在 9 月原计划募集 300 亿美元、估值至少 1.4 万亿美元，现已下调为最多 200 亿美元、估值 1.25 万亿美元，并延长了投资者承诺期限；计划中的 IPO 被推迟到 2027 年上半年。FT 还给出一组对比：OpenAI 上个季度的营业亏损约为 135 亿美元（含股权激励），同期 Anthropic 约为 5.67 亿美元。CoinDesk 另引述称，OpenAI 今年早些时候已融资 1220 亿美元，并计划进入债券市场，但尚未获得主要评级机构的信用评级；该公司未立即回应 CoinDesk 的置评请求。与融资同时被放在一起讨论的，还有 The Information 的另一组数字：报道称 OpenAI 预计今年现金消耗约 450 亿美元，比 2 月向投资者给出的 250 亿美元高出约 80%，并预计 2027 年再消耗约 400 亿美元；收入则有望在 2027 年增至约 1050 亿美元。这些数字均来自媒体引述，OpenAI 尚未看到公开的直接确认，引用时需要标明出处，不能写成公司已经官宣的财报。<br>
+选题角度：不要写成“OpenAI 要没钱了”。更值得写的是——产品还在把 Dots 铺向全球，资本却开始对“万亿美元估值加巨额算力开支”重新要价。可以把这笔账和 Anthropic 已经上市、投资者多了一个可交易的对照，放在同一篇里。<br>
+来源：<a href="https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation" target="_blank" rel="noopener">CoinDesk 对 FT 报道的转述</a>｜<a href="https://dailyai.com/2026/12/openai-cuts-its-price-and-still-struggles-to-raise-20bn-ft-says/" target="_blank" rel="noopener">DailyAI 对 FT 与 The Information 的转述</a>｜<a href="https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26" target="_blank" rel="noopener">FT 原文（付费墙）</a></p></article>
+<h2 id="item-02">OpenAI 将 Dots 放进全球 Plus，并加上密码管理器登录与 ChatGPT Wallet 代付</h2>
+<article class="article"><p>12 月 2 日，OpenAI 宣布，Dots 向全球 ChatGPT Plus 开放，并在欧洲经济区、英国和瑞士扩大各档可用性。官方的表述是：Dots 现已在 Plus、Pro、Business Standard 和 Business Premium 上全球可用，Enterprise 工作区默认开启。Dots 于今年 9 月首次推出，定位为可承担持续性事务的主动助手。这次补上的关键能力包括：经用户同意后，可用个人 1Password 保险库或 ChatGPT 密码管理器，在 Dots 的云电脑上登录网站；也可通过与美国运通、Chase、Mastercard 和 Visa 合作的 ChatGPT Wallet 完成下单，每笔交易需用户审核批准，钱包会向 Dots 和商家隐藏真实卡号。Wallet 目前面向美国的 Plus 和 Pro 用户。官方还说，用户可在 ChatGPT、Slack 里找到自己的 Dot，也可在 ChatGPT 或 Apple CarPlay 里呼叫，符合条件的 Pro 用户还能通过 iMessage 或 RCS 发消息；“即将”会有独立邮箱。应用里新增活动视图，可查看正在进行和后台盯着的任务。Dots 已包含在 Plus、Pro 和 Business 套餐中，并暂时提高了用量；Enterprise 团队可免费试用至 2027 年 1 月 13 日。同一天，OpenAI 还宣布扩大与 Salesforce 的合作：增强版插件进入测试，把 Sales Cloud、Marketing Cloud 和 Revenue Cloud 的流程接到 ChatGPT 和 Dots；Salesforce 也将向其开发和知识工作者提供 ChatGPT Enterprise 与 Codex。<br>
+选题角度：可写成一次“助手开始碰账号和真金白银”的节点。要分清两件事：代登录、代下单已经写进官方能力；但 Wallet 目前只在美国，且每笔仍要人点头。真正可测的，是它会不会少问已经给过的权限，又会不会在改订单、退款和发邮件这种不可逆动作前停下来。<br>
+来源：<a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/" target="_blank" rel="noopener">OpenAI 官方博客：向更多人开放 Dots</a>｜<a href="https://openai.com/index/expanding-our-salesforce-partnership/" target="_blank" rel="noopener">OpenAI 与 Salesforce 扩大合作</a>｜<a href="https://x.com/OpenAI/status/2128136924430991456" target="_blank" rel="noopener">OpenAI 的公告帖</a></p></article>
+<h2 id="item-01">谷歌发布 Gemini 4 Live 与 Gemini 4 Live Translate：首音延迟 0.39 秒，实时翻译覆盖 70 多种语言</h2>
+<article class="article"><p>12 月 2 日，谷歌官方博客宣布推出两个新的实时音频模型，分别接替 Gemini 3.8 Live 和 Gemini 3.5 Live Translate。官方称，Gemini 4 Live 的首次出声时间（time to first audio）降到 0.39 秒，较上一代“超过 1 秒”提速 3 倍以上；开发者可调节思考强度（thinking level），简单对话求快，复杂任务再提高思考档。需要多步调用工具时，模型会先回应，再在后台并行完成工作。在高思考档下，官方给出的 Tau Voice v2 成绩为 79.6%，上一代为 65.1%。Gemini 4 Live Translate 把开始翻译前的等待从“超过 3 秒”降到“不到 2 秒”，覆盖 70 多种语言，并改进了回声抑制，方便外放和可穿戴设备使用。两个模型都为 Google AI Studio 和 Gemini Live API 提供了 2000 多种预设音色；品牌音色复制面向 Gemini API 的 Tier 3 项目，并附带口头同意校验。官方写明：Gemini 4 Live 已在 Antigravity 和 Gemini 应用上线，正在搜索中推送；Live Translate 正在谷歌翻译和 Google Meet 中推送；两者稍后也会用于 Gemini 商务版，以及“新近公布、内置 Gemini 的智能眼镜”。Live API 的 token 定价与 Gemini 3.8 Live 相同。这些时延和基准数字均来自谷歌自己的评测，第三方实测尚未看到。<br>
+选题角度：不要写成“语音助手终于完美了”。更值得测的是——0.39 秒的第一句之后，多步工具调用会不会仍然让人等；以及不到 2 秒起译，在中英、方言和嘈杂环境下能不能跟上说话节奏。智能眼镜 12 月 10 日前后如果如期上市，这条会从软件新闻变成硬件体验新闻。<br>
+来源：<a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/" target="_blank" rel="noopener">谷歌官方博客</a>｜<a href="https://aistudio.google.com/docs/changelog" target="_blank" rel="noopener">Gemini API 更新说明</a>｜<a href="https://x.com/sundarpichai/status/2128176058906399018" target="_blank" rel="noopener">皮查伊的帖子</a></p></article>
+</div>
+<footer>内容来自每日简报整理，供选题与素材使用</footer>
+</body></html>
