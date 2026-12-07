@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Mon, 07 Dec 2026 23:59:33 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Mon, 07 Dec 2026 23:59:49 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] 《金融时报》：深度求索、月之暗面进入物理 AI，加入为人形机器人做“大脑”的竞赛</title><link>https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de</link><guid isPermaLink="true">https://www.ft.com/content/8591fdf6-be02-4d6c-838c-083c67a6c0de</guid><category>机器人</category><author>每日简报</author><pubDate>Mon, 07 Dec 2026 00:05:41 +0000</pubDate><description><![CDATA[<p>12 月 4 日，《金融时报》报道，中国头部大模型实验室深度求索（DeepSeek）和月之暗面（Moonshot，Kimi 的开发商）正在进入面向机器人的“物理 AI”，与谷歌 DeepMind 等一同争夺能够驱动人形机器人的通用智能。报道把这件事写成一场“大脑”竞赛，但没有公布具体产品、技术系统、发布时间或部署地点。</p>
 <p>公开招聘信息提供了比标题更具体的线索。深度求索官方招聘中，多模态研究方向的岗位把具身智能写进职责：通过与仿真环境和真实机器人的交互，改进通用具身智能体，并降低响应时延、提高效率；要求还涉及机器人控制，以及对仿真或真机结果的分析，数据则包括人类示范、动作捕捉和机器人轨迹。国内科技媒体 12 月 6 日还写到，MiniMax 的社招页面同期出现“具身智能方向大模型算法工程师”，职责指向面向具身任务的多模态模型、长程任务规划和可复现的具身能力评测。月之暗面被部分报道写成“据称通过内部推荐接触具身人才”，这一条目前仍是媒体转述，不是公司自己的正式公告。</p>
 <p>需要分开看的是：招聘和报道中的方向，不等于已经交出可对外演示的机器人模型，更不是已经在某款商用本体上稳定上岗。DeepMind 已有 Gemini Robotics 系列在先，国内大模型公司此举说明“会聊天”和“能动手”正在被当成同一场竞赛的上下半场，但验收标准仍然是真机任务能不能重复完成。</p>

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 每日简报 · 2026-12-08</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="bar">
+<h1>AI 每日简报 · 2026-12-08</h1>
+<div class="navlinks">
+<a href="../../index.html">首页</a>
+
+</div>
+</div></header>
+<div class="article-wrap"><p class="lead">AI · 2026-12-08</p>
+<h2 id="item-05">Cohere 发布开源语音识别模型 Transcribe 2 与 450M 的 Nano 版，Apache 2.0 许可</h2>
+<article class="article"><p>12 月 7 日，Cohere 发布两款开放权重的语音识别模型：Transcribe 2（20 亿参数）和 Transcribe 2 Nano（4.5 亿参数），均采用 Apache 2.0 许可，权重已放到 Hugging Face。官方称，二者新增了原生的词级时间戳、自动语言检测，以及逐字稿和整理稿两种输出模式；训练覆盖 14 种语言，包括英语、法语、德语、中文（普通话）、日语、韩语、阿拉伯语等。<br>
+官方给出的榜单数据是：Transcribe 2 在 Hugging Face Open ASR Leaderboard 的英语和多语评测中，都是排名最高的开放权重模型；在 7 个公开英语数据集上的平均词错误率为 4.39%，比 Cohere 今年 3 月的原版 Transcribe 低 1.87 个百分点，比 OpenAI Whisper large-v3 低 3.45 个百分点。Nano 版的英语词错误率为 5.22%，官方称其体积只有原版的四分之一，却达到原版的准确率。这些对比来自 Cohere 自己公布的榜单快照，官方也注明“数据截至发布时”。<br>
+选题角度：开源语音识别又往前走了一步，而且小到能放进日常设备。适合做字幕、播客整理、车载或家庭设备本地转写的实测选题。<br>
+来源：<a href="https://cohere.com/blog/transcribe-2" target="_blank" rel="noopener">Cohere 官方博客</a></p></article>
+<h2 id="item-03">阿里发布视频模型 HappyWan：单次生成最长 45 秒，一次请求最多 70 个参考素材</h2>
+<article class="article"><p>12 月 7 日，阿里巴巴集团官方账号在 X 上发布 HappyWan，称它是“全球首个能单次生成 45 秒片段的视频模型”，支持最多 70 个全模态参考输入、电影感画面、逐帧精确编辑和原生多语言。生成式媒体平台 fal 同日发新闻稿称，HappyWan 已在其平台上线，是阿里 Wan 系列的第四代、Wan 3 的后继；发布前外界多称它为 Wan 4.0。<br>
+fal 的介绍是：HappyWan 能在一次生成中产出最长 45 秒、画面连贯的视频，带原生对白、音乐和音效，长度足以容纳一条完整广告或一集短剧，不必把多个短片拼起来；单次请求最多可输入 70 个参考素材，其中最多 50 张图片、10 段视频和 10 段音频，用来锁定角色、场景和声音。它能生成 30 多种语言和方言的对白、音乐和画面文字，也能只修改片段中的某个时间段或某个元素。fal 提供文生视频、图生视频、参考生视频、视频编辑、视频延长五个接口。需要注意的是，fal 新闻稿一处写到接口输出最高 720p，另一处引用其发言人称该模型“以生成 1080p 带同步音频的视频著称”，两个口径不完全一致。以上均为阿里和 fal 的官方说法，不是独立评测。<br>
+选题角度：视频模型的竞争点正在从“画质”转向“一次能不能拍完一场戏”。可以做成对比：45 秒单次生成，能不能减少短剧和广告团队拼接镜头时的角色走样。<br>
+来源：<a href="https://x.com/AlibabaGroup/status/2129976124898005053" target="_blank" rel="noopener">阿里巴巴集团官方帖</a>｜<a href="https://www.prnewswire.com/news-releases/fal-launches-alibabas-happywan-ai-video-model-302959545.html" target="_blank" rel="noopener">fal 新闻稿（PR Newswire）</a></p></article>
+<h2 id="item-06">DatologyAI 完成 1 亿美元 B 轮融资，估值 10 亿美元：帮企业用自己的数据训练自有模型</h2>
+<article class="article"><p>12 月 7 日，训练数据筛选公司 DatologyAI 宣布完成 1 亿美元 B 轮融资，估值 10 亿美元，由 Bain Capital Ventures 和 NEA 共同领投，Battery Ventures、HRT Ventures 新加入，Amplify Partners、Felicis、Radical Ventures 跟投。公司成立于 2023 年，此前在 2024 年 5 月完成 4600 万美元 A 轮；加上本轮，累计融资超过 1.57 亿美元。<br>
+SiliconANGLE 报道，DatologyAI 的平台 Datology Curation Studio 完全运行在客户的私有云或本地环境中，以公开、授权和专有数据为输入，自动生成优化后的训练数据集，流程分为清洗、校准、生成和组合四步。公司称，其筛选方法最高可让专用模型的算力效率提升 100 倍；在一个例子中，用其筛选数据训练的模型，以少六倍的预训练算力达到了基于 39 个公开数据集构建的基线水平。公司还称，过去一年收入增长 10 倍，达到数千万美元中段；客户包括汤森路透、Hudson River Trading、Deepgram 等。汤森路透 8 月发布的专有法律模型 Thomson-1 使用了经 DatologyAI 筛选的数据，DatologyAI 称其最终训练的算力成本为 45 万美元。这些效率和收入数字均为公司口径。<br>
+选题角度：当开源权重模型越来越容易拿到，“谁掌握自己的数据”就成了企业自建模型的关键。可写成“模型公司之外，数据筛选正在变成一门独立生意”。<br>
+来源：<a href="https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/" target="_blank" rel="noopener">SiliconANGLE</a>｜<a href="https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data" target="_blank" rel="noopener">DatologyAI 官方博客</a></p></article>
+<h2 id="item-01">【进展】英伟达：众议院公布总法律顾问闭门问询全文，CBS 披露 2020 年收购 Mellanox 时对华保密承诺；股东起诉董事会</h2>
+<article class="article"><p>此前：12 月 4 日简报已报道黄仁勋首次出席公开国会听证，承认装有英伟达芯片的计算机正被走私进中国，但称公司并未明知故犯；12 月 5 日简报已报道英伟达推迟提交 10-Q，文件称内部控制存在“重大缺陷”；12 月 7 日简报已报道两党议员追问商务部长勒特尼克对出口管制的监管，司法部长布兰奇称目前尚未掌握英伟达违法的证据。当时泰特 12 月 2 日的闭门问询尚未公布完整文字稿，2020 年对华保密条款的内容也未见报道。<br>
+这次新增：12 月 7 日，众议院中国问题特别委员会主席约翰·穆勒纳尔（John Moolenaar）和众议院外交委员会主席布赖恩·马斯特（Brian Mast）公布了英伟达总法律顾问蒂姆·泰特（Tim Teter）12 月 2 日宣誓接受闭门问询的完整文字稿。两位主席在声明中说，问询“留下了更多问题”：英伟达是否建立了基本的出口管制合规体系，黄仁勋是否让公司为 Megaspeed 和黄乐（Alice Huang）作出不当举动；他们举例包括，英伟达曾就新加坡政府对 Megaspeed 的调查，回应美国政府的信息索取，也曾帮助阿里巴巴等中国公司协商 H200 芯片的安全条件。他们表示，需要进一步调查，并需要更强的出口管制。<br>
+同一天，CBS 新闻刊发调查。报道称，2020 年英伟达收购以色列网络公司 Mellanox 时，因后者在中国有大量业务（2019 年约 13 亿美元营收中有 3.72 亿美元来自中国），须经中国国家市场监督管理总局批准；中国监管机构附加了七项条件，包括继续向中国市场供应英伟达 GPU 加速器和 Mellanox 网络硬件，其中最后两项被列为保密。CBS 援引对泰特上周三证词的描述称，其中一项保密承诺是“不把关键技术迁回美国”（not to onshore critical technology to the United States）。贸易专家的解读是：这等于承诺不把 Mellanox 产品的生产从以色列移到美国。CBS 还援引中国企业公开文件称，一些中国公司用 Mellanox 高速网络，把性能较低的英伟达芯片串联起来训练 AI；DeepSeek 的技术报告也写到，其模型用较低规格的英伟达芯片搭配 Mellanox 高速网络训练。但 CBS 也写明，这些文件没有说明芯片最初何时进入中国，因此无法判断是否违反出口管制；协议本身的存在也不等于已经认定英伟达违法。英伟达一贯表示遵守出口规定，对 CBS 的置评请求未作回应。<br>
+股东诉讼方面，彭博社、路透社 12 月 7 日报道，股东罗布·詹尼斯（Rob Jennis）通过其信托，上周五在特拉华州衡平法院对黄仁勋和另外 10 名英伟达董事提起代表公司的衍生诉讼。诉状称，董事会在外部独立调查尚未结束时，于 11 月 23 日让黄仁勋复职，违反了受托义务；并称董事会是在屈从特朗普总统的推动，11 名董事中至少半数对黄仁勋缺乏独立性。这些都是原告的指控，尚待法院审理。<br>
+股价方面，英伟达周一（12 月 7 日）收于 130.87 美元，跌 5.72%；据钜亨网，两个交易日累计下跌约 13.1%，较 10 月 6 日的盘中高点 243.37 美元回落约 46.2%。另据 CBS 12 月 6 日（美国东部时间晚间）援引知情人士报道，司法部正在调查黄乐是否违反《外国代理人登记法》（FARA）或美国法典第 18 编第 951 条，该调查与出口管制调查分开进行，黄乐未被起诉，中国外交部此前称相关指控“毫无根据”。<br>
+选题角度：不要写成“英伟达与中国有秘密协议，已经坐实违规”。更值得写的是——焦点从“芯片有没有被走私”，扩展到“美国公司当年为了并购审批，私下向中国监管作出了什么承诺”。下一个可核对的节点，是黄仁勋周四（12 月 10 日）出席众议院情报委员会的闭门听证。<br>
+来源：<a href="http://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview" target="_blank" rel="noopener">众议院中国问题特别委员会：公布泰特问询文字稿</a>｜<a href="https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/" target="_blank" rel="noopener">CBS 新闻调查</a>｜<a href="https://thenextweb.com/news/nvidia-investor-sues-board-reinstating-jensen-huang-delaware" target="_blank" rel="noopener">The Next Web 对股东诉讼的报道</a>｜<a href="https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/" target="_blank" rel="noopener">CBS：司法部调查黄乐</a>｜<a href="https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E8%88%87%E4%B8%AD%E5%9C%8B-%E7%A7%98%E5%AF%86%E5%8D%94%E8%AD%B0-%E6%A2%9D%E6%AC%BE%E6%9B%9D%E5%85%89-%E8%82%A1%E5%83%B9%E5%86%8D%E8%B7%8C%E8%BF%916-213317288.html" target="_blank" rel="noopener">钜亨网</a></p></article>
+<h2 id="item-04">Meta 个人智能体 Muse 进入欧盟，18 岁以上可用；欧委会称 Meta 事先告知，相关合规讨论仍在进行</h2>
+<article class="article"><p>12 月 7 日，Meta 官方新闻稿宣布，个人 AI 智能体 Muse 即日起在欧盟上线。官方称，Muse 可免费使用，需要更多用量的用户可选择订阅；用户可以给自己的 Muse 起名字、选外观和性格，让它搭建家庭计划表、储蓄追踪器这类自定义“空间”，并在 Muse 应用或 WhatsApp 里和同一个 Muse 对话。Muse 由 Meta 超级智能实验室的首个模型 Muse Spark 驱动。官方强调用户“始终掌控”：发送邮件、代为购买等重要操作前，Muse 会先征得同意；每个 Muse 在云端有一台专属虚拟电脑，登录信息保存在那里，Muse 看不到密码和支付方式；与 Muse 的对话和虚拟机中的数据不会共享给 Meta 的广告系统。<br>
+Politico 报道，这距离 Muse 在美国上线约三个月，Muse 仅面向 18 岁以上用户；欧盟委员会发言人此前表示，Meta 已就 Muse 即将在欧盟发布事先告知委员会，推出该服务会影响 Meta 对欧盟数字竞争规则的整体合规情况，双方的讨论仍在进行。爱尔兰数据保护机构此前也表示与 Meta 就 Muse 进行过沟通。第三方媒体 Trending Topics 梳理欧盟版条款后称，用于改进 Meta AI 的训练选项在首次启动时默认开启，用户需到设置中关闭；Meta 发布博客只写了用户可以自行决定是否允许用于训练，没有提到默认状态。这一点是第三方对条款的解读，建议以 Meta 官方条款原文为准。<br>
+选题角度：可以写成“个人智能体在欧洲正面撞上监管”。值得看的不是上线当天，而是欧委会所说的“整体合规”讨论，会不会给智能体代办购物、发邮件划出新的边界。<br>
+来源：<a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/" target="_blank" rel="noopener">Meta 官方新闻稿</a>｜<a href="https://www.politico.eu/article/meta-launches-ai-assistent-muse-in-the-eu/" target="_blank" rel="noopener">Politico</a>｜<a href="https://www.trendingtopics.eu/meta-muse-europe-ai-training/" target="_blank" rel="noopener">Trending Topics 对欧盟条款的梳理</a></p></article>
+<h2 id="item-08">哈佛商学院工作论文：截至 4 月仅 2.9% 的美国消费者为主要生成式 AI 服务付费，四大服务商年留存率 20%–45%</h2>
+<article class="article"><p>哈佛商学院工作论文《生成式 AI 的竞争：来自消费者需求的证据》（Competition in Generative AI: Evidence from Consumer Demand），由马克·伊根（Mark Egan）教授领衔，分析了 1.74 亿美国消费者的 1140 亿笔信用卡和借记卡交易。论文发现，截至 2026 年 4 月，约 2.9% 的美国消费者至少为一项主要生成式 AI 服务付过费；OpenAI、Anthropic、谷歌和 xAI 四家的年度留存率在 20% 到 45% 之间。作为对照，SaaS Capital 的基准调查显示，2025 年面向企业的 SaaS 公司年度总收入留存率中位数为 91%，但这是企业订阅，和消费者 AI 订阅并不完全可比。<br>
+论文还估计，价格上涨 10% 会使消费者需求下降 46%；几乎所有付费订阅者都选择每月 30 美元及以下的基础档，并把 ChatGPT、Claude、Gemini 等视为相近的替代品。同时订阅多个服务在重度用户中仍常见，但随着头部模型能力趋同，这种“多栖”在减少，大模型发布前后的换订会明显增加。该论文尚未经过同行评审；数据截至 4 月，报道集中出现在 12 月 6 日至 7 日。上一期简报未写入，本期补上。<br>
+选题角度：可以和 12 月 5 日简报中“OpenAI 年化收入停在约 500 亿美元”放在一起看。一边是公司对内把收入当成上市前的北极星，一边是消费者端付费比例低、留存不高。值得追的是——收入增长接下来更多靠企业客户和广告，还是能把普通用户变成长期付费者。<br>
+来源：<a href="https://www.hbs.edu/faculty/Pages/item.aspx?num=69649" target="_blank" rel="noopener">哈佛商学院工作论文页面</a>｜<a href="https://finance.yahoo.com/technology/ai/articles/harvard-finds-just-2-9-161227420.html" target="_blank" rel="noopener">《财富》（Yahoo Finance 转载）</a></p></article>
+<h2 id="item-02">OpenAI、微软、英伟达与 Notion 发起“可互操作上下文”工作组：技能和知识库可以带走，记忆和聊天记录不在承诺内</h2>
+<article class="article"><p>12 月 7 日（美国东部时间），彭博社率先报道，英伟达、微软和 OpenAI 正在组建一个新的联盟，目标是让用户能在不同的人工智能智能体之间交换数据。随后，四家公司——Notion、OpenAI、微软、英伟达——在 interoperable-context.org 发布联合信函，页面标注“最后更新 12 月 7 日”。Notion 创始人赵伊凡（Ivan Zhao）在 X 上表示，Notion 与另外三家一起发起了这个工作组，并向所有做 AI 的公司开放加入。<br>
+信函把“上下文”定义为让智能体在工作中有用的东西：习惯和偏好、可信的信息来源、团队的工作方式、一封好邮件该怎么写。它列举的可互操作上下文包括：多个智能体共用的知识库；从单一来源复用到任何智能体的插件、技能和指令；一个智能体生成、另一个智能体能使用的文档和其他成果。四家公司承诺：已有标准的地方，采用并扩展；没有标准的地方，共同制定。信函点名的现有基础是 MCP、AGENTS.md、Agent Skills 和 Agent Plugins，并称这些“只是开始”。<br>
+边界要写清。信函同时写明，并非所有数据都需要互操作：用户和平台可能合理地希望对话历史、记忆、个性化等内部状态留在某个智能体或平台内部，提供方也可能需要保护专有的模型和系统信息。信函没有提出新的技术规范、时间表或治理机构；加入方式是发邮件到 join@interoperable-context.org。据 i10X 等报道，截至 12 月 7 日，网站上的协作方仍只有这四家，Anthropic 和谷歌——它们分别推出了 MCP 和参与了相关标准——没有署名。<br>
+选题角度：不要写成“智能体之间已经能自由搬家”。可写的是——你亲手写的技能和说明，有望跟着你换平台；智能体在相处中“学会的关于你的事”，大概率还留在原来那家。值得追的是，另外几家大厂会不会加入，以及有没有真正可用的格式出来。<br>
+来源：<a href="https://interoperable-context.org/letter" target="_blank" rel="noopener">Interoperable Context 联合信函</a>｜<a href="https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful" target="_blank" rel="noopener">彭博社</a>｜<a href="https://i10x.ai/news/interoperable-context-openai-microsoft-nvidia-notion-agent-memories" target="_blank" rel="noopener">i10X 对信函范围的梳理</a></p></article>
+<h2 id="item-09">Meta 与四所大学发布 Mini-Frontier-Lab：让智能体干 AI 实验室的活，最好的组合只在 3.4% 的尝试中达到专家基准</h2>
+<article class="article"><p>Meta FAIR 与加州大学伯克利分校、斯坦福、普林斯顿、华盛顿大学的研究者发布开源基准 Mini-Frontier-Lab，采用 MIT 许可。它把前沿 AI 实验室的日常工作拆成 29 个任务：6 个预训练、4 个中期训练与监督微调、8 个强化学习、5 个智能体开发、6 个对齐与部署。每个任务在 8 张英伟达 H100 或 H200 上运行 3 到 14 小时；8 种智能体组合每个任务各跑两次，共 464 次试验。<br>
+结果是：最好的组合——在 Claude Code 中运行的 Anthropic Fable 5.2——只在 58 次试验中的 2 次达到研究者设定的“前沿水平”（专家参考方案的结果），即 3.4%；在 Codex 中运行的 OpenAI GPT-6.2 Astra 达到 1 次（1.7%），但其“前沿得分”（从基线到目标所缩小差距的比例）最高，为 43.7%。另一项全流程测试中，7 个智能体获得 54 小时和 8 张 H200，要从随机权重做出一个完整助手，其中 5 个做出了能对话的模型，参数量在 9.7 亿到 21.4 亿之间，但它们在智能体终端任务上的得分都是 0。以上均为项目方的评测。据第三方报道，该基准于 12 月 6 日发布，上一期简报未写入，本期补上。<br>
+选题角度：不要写成“AI 还做不了研究”。更准确的是——智能体能把模型从头训到能聊天，但很少达到专家定的标准。适合做成“AI 能不能接手 AI 实验室”的进度表。<br>
+来源：<a href="https://aifrontierpost.com/articles/meta-mini-frontier-lab-ai-agent-benchmark/" target="_blank" rel="noopener">AI Frontier Post</a>｜<a href="https://aicoder.com/news/news-20261206-meta-mini-frontier-lab-rsi-benchmark-29-tasks-8-gpu-3-4-percent" target="_blank" rel="noopener">AICoder</a></p></article>
+<h2 id="item-07">《哈利·波特》出版商 Bloomsbury 收到 Anthropic 版权和解首笔款项 720 万英镑</h2>
+<article class="article"><p>12 月 7 日，伦敦上市的出版商 Bloomsbury 披露，已收到 Anthropic 支付的 720 万英镑，这是美国一起针对 Anthropic 的版权集体诉讼和解的首笔款项。这起和解总额 15 亿美元，源于作者起诉 Anthropic 下载盗版书籍训练 Claude。据报道，这是美国已知规模最大的版权和解。美国加州北区联邦地区法院此前认定，Anthropic 因下载盗版书籍建立和维护中央书库而需承担责任；法院同时把“用书训练模型”与“获取盗版副本”区分开来。<br>
+Bloomsbury 今年 7 月已宣布将分享这笔和解的款项，并称在本财年下半年会收到多笔付款，但没有披露后续金额和时间。报道称，诉讼涉及的 48.2 万部作品中，约 91% 已被认领。Bloomsbury 股价周一早盘上涨 3%。<br>
+选题角度：版权诉讼开始从“判决”变成“到账”。可以做成盘点：这笔 15 亿美元的和解怎么分，其他针对 AI 公司的版权诉讼还卡在哪一步。<br>
+来源：<a href="https://www.independent.co.uk/news/business/bloomsbury-anthropic-claude-authors-london-b3097850.html" target="_blank" rel="noopener">《独立报》</a>｜<a href="https://thenextweb.com/news/bloomsbury-first-anthropic-settlement-payment" target="_blank" rel="noopener">The Next Web</a></p></article>
+</div>
+<footer>内容来自每日简报整理，供选题与素材使用</footer>
+</body></html>
