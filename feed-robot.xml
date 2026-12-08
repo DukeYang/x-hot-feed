@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Tue, 08 Dec 2026 00:00:20 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Tue, 08 Dec 2026 23:42:56 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] 瑞士保险科技公司 1B 宣布 HUMANO-SURE：计划 2027 年初在欧盟推出类似车险的人形机器人责任险，节点对上 12 月 9 日生效的欧盟新版产品责任指令</title><link>https://www.humanoidsdaily.com/news/1b-humano-sure-humanoid-robot-liability-insurance-eu</link><guid isPermaLink="true">https://www.humanoidsdaily.com/news/1b-humano-sure-humanoid-robot-liability-insurance-eu</guid><category>机器人</category><author>每日简报</author><pubDate>Tue, 08 Dec 2026 00:06:36 +0000</pubDate><description><![CDATA[<p>12 月 7 日，瑞士保险科技公司 1B 宣布 HUMANO-SURE，计划 2027 年初在欧盟推出面向企业和家庭的人形机器人责任险，同日宣布前德国商业银行 CEO Manfred Knof 加入公司任联合创始人并投资。Humanoids Daily 作了报道。</p>
 <p>运作方式参照欧洲机动车第三者责任险：投保的是机器人的“保有者”，即使用它的企业或家庭；机器人伤人或损坏他人财物时由保单赔付，如果原因是产品缺陷（例如软件漏洞），保险公司可以向制造商追偿。1B 起步时作为管理型总代理，负责设计、销售和管理保单，由它尚未公布名称的成熟保险公司承保；保费也未公布。公司称其数据平台会记录每台投保机器的运行数据，并比作飞机的飞行记录仪。</p>
 <p>时间点对上 12 月 9 日生效的欧盟新版产品责任指令（Directive (EU) 2024/2853）：软件被纳入“产品”，受伤一方无需证明制造商有过失，只需证明产品有缺陷并造成损害；对人身伤害，成员国不能再设赔偿上限；制造商在欧盟境外时，进口商或供应链中的其他公司可能承担责任。报道也提到，欧盟以外已有类似产品：英国 Tokio Marine HCC 与经纪商 Adrian Flux 在 10 月底推出家庭人形机器人保险，中国太平洋保险在 2025 年 10 月推出面向商业部署、结合财产损失与第三者责任的保险产品（报道写作“Ji Zhi Bao”）。1B 自称是欧盟首个专为人形机器人打造的保险产品。</p>
