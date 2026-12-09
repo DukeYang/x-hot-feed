@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Tue, 08 Dec 2026 23:49:11 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Wed, 09 Dec 2026 23:45:28 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] 柔性触觉企业华威科完成数亿元 B 轮：国科投资领投，资金用于扩充 IDM 产能、建设触觉智能平台</title><link>https://news.pedaily.cn/202612/572926.shtml</link><guid isPermaLink="true">https://news.pedaily.cn/202612/572926.shtml</guid><category>机器人</category><author>每日简报</author><pubDate>Wed, 09 Dec 2026 00:06:40 +0000</pubDate><description><![CDATA[<p>投资界 12 月 8 日报道，武汉华威科智能技术有限公司近日完成数亿元 B 轮融资，由国科投资领投，农银资本、中兵顺景、基石资本、申万创新跟投，老股东因时机器人、光谷产投追加投资。观点网写到，公司 12 月 8 日宣布完成 B 轮数亿元资金交割。</p>
 <p>华威科成立于 2011 年，由中国科学院院士熊有伦发起创立，做柔性触觉传感器，也就是“电子皮肤”。资金将用于核心技术研发、扩充 IDM 制造平台产能，以及建设 TIP 触觉智能平台，打通触觉硬件、数据与模型的闭环。据华威科介绍，其人形机器人电子皮肤市场占有率领先，累计配套灵巧手超过 4 万台；智能汽车领域，2025 年车规级电子皮肤累计交付超百万片。这些是公司口径。灵巧手企业因时机器人也是其股东。</p>
 <p>选题角度：灵巧手厂商入股触觉厂商，说明“手”的竞争已经下沉到皮肤和触觉数据。值得问的是，触觉数据能不能像视觉数据一样直接喂给模型。</p>
