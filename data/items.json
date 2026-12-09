@@ -1,5 +1,22 @@
 [
  {
+  "id": "brief-robot-2026-12-10-07",
+  "kind": "brief-item",
+  "user": "每日简报",
+  "name": "每日简报",
+  "category": "机器人",
+  "title": "World Mechanics 携 3000 万美元亮相：a16z 领投的“物理 AI 可解释性”实验室，研究机器人、手术机器人和自动驾驶模型到底学会了哪些物理概念",
+  "summary": "SiliconANGLE 12 月 9 日报道，物理 AI 可解释性研究机构 World Mechanics PBC 正式亮相，并宣布获得 3000 万美元融资。这是一轮预种子轮，由 Andreessen Horowitz 领投，Radical Ventures、Laude Ventures、Toyota Ventures、Samsung Venture I…",
+  "text": "SiliconANGLE 12 月 9 日报道，物理 AI 可解释性研究机构 World Mechanics PBC 正式亮相，并宣布获得 3000 万美元融资。这是一轮预种子轮，由 Andreessen Horowitz 领投，Radical Ventures、Laude Ventures、Toyota Ventures、Samsung Venture Investment 等参投。公司今年成立，注册为公共利益公司。\n\n公司的判断是，迄今的可解释性研究主要针对语言模型，物理 AI 系统到底学会了哪些关于物体、运动和物理规律的东西，仍是空白。它结合机器学习和神经科学，识别模型学到了速度、力等哪些物理概念，以及是否用对了，再把失败追溯到训练数据。公司举例，在一次实验中，一个用行车记录仪画面训练的模型，似乎把自家车雨刷的运动误当成了另一辆横穿的车。联合创始人兼首席执行官 Sonia Joseph 是 Mila 和麦吉尔大学的博士研究者，曾在 Meta FAIR 的世界模型团队研究物理推理的可解释性；她说：“可解释性应当是安全关键应用的基线，而不是可有可无。”公司称将与手术医疗和安全领域的早期设计伙伴合作。\n\n选题角度：机器人进工厂、进家庭之前，要先回答“它为什么会出错”。适合写成一篇：当机器人开始在人身边干活，能不能解释自己的判断，会不会成为客户验收的一项指标。\n\n来源：[SiliconANGLE](https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/)",
+  "created_at": "2026-12-10T00:06:44.000Z",
+  "metrics": {},
+  "media": [],
+  "url": "https://siliconangle.com/2026/12/09/world-mechanics-debuts-with-30m-to-open-the-black-box-of-physical-ai/",
+  "brief_date": "2026-12-10",
+  "brief_key": "robot",
+  "added_at": "2026-12-09T23:50:10.413124+00:00"
+ },
+ {
   "id": "brief-auto-2026-12-10-05",
   "kind": "brief-item",
   "user": "每日简报",
@@ -17,6 +34,23 @@
   "added_at": "2026-12-09T23:45:28.379003+00:00"
  },
  {
+  "id": "brief-robot-2026-12-10-03",
+  "kind": "brief-item",
+  "user": "每日简报",
+  "name": "每日简报",
+  "category": "机器人",
+  "title": "美国 Noble Machines 开放新一代工业人形 Moby 预订：首批客户交付定在 2027 年二季度；松下 12 月 9 日宣布通过产业基金入股，金额未披露",
+  "summary": "12 月 9 日，Humanoids Daily 和 ASSEMBLY 报道，加州桑尼维尔的 Noble Machines 开放新一代 Moby 的早期预订，首批客户交付计划在 2027 年二季度开始，这将是 Noble 第一款商业销售的机器人。公司没有公布新一代的价格和规格；其官网列出的负载 50 磅（约 23 公斤）、续航 5 小时、行走速度 0.8 米…",
+  "text": "12 月 9 日，Humanoids Daily 和 ASSEMBLY 报道，加州桑尼维尔的 Noble Machines 开放新一代 Moby 的早期预订，首批客户交付计划在 2027 年二季度开始，这将是 Noble 第一款商业销售的机器人。公司没有公布新一代的价格和规格；其官网列出的负载 50 磅（约 23 公斤）、续航 5 小时、行走速度 0.8 米/秒，没有说明对应哪一代。\n\nNoble 的卖点是开放：客户可以在全身控制、已学技能、任务编排三个层面调用接口，机器人在客户现场学到的数据和技能归客户所有。公司列举的任务包括建筑工地分拣清理废料、月台装卸货车、从工厂货架取零件并送到装配线。同日，松下新闻稿宣布，通过与 SBI Investment 共同管理的“Panasonic Kurashi Visionary Fund”投资 Noble Machines；Humanoids Daily 写到，Ricoh Innovation Fund、SDF 和日本建筑承包商清水建设也加入了这一轮，金额未披露。Moby 的首次公开展示将在 CES 2027 舍弗勒（Schaeffler）展台上进行。\n\n选题角度：美国工业人形开始用“数据和技能归客户”来对抗租赁运营模式。可以对照国内工厂落地案例，看客户真正在意的是机器人本身，还是现场积累下来的技能资产。\n\n来源：[Humanoids Daily](https://www.humanoidsdaily.com/news/noble-machines-moby-pre-orders-q2-2027)｜[ASSEMBLY](https://www.assemblymag.com/articles/100643-new-humanoid-robot-can-pick-parts-from-bins-and-deliver-kits-to-assembly-lines)｜[松下新闻稿](https://news.panasonic.com/global/press/en261209-2)",
+  "created_at": "2026-12-10T00:06:04.000Z",
+  "metrics": {},
+  "media": [],
+  "url": "https://www.humanoidsdaily.com/news/noble-machines-moby-pre-orders-q2-2027",
+  "brief_date": "2026-12-10",
+  "brief_key": "robot",
+  "added_at": "2026-12-09T23:50:10.413124+00:00"
+ },
+ {
   "id": "brief-ai-2026-12-10-05",
   "kind": "brief-item",
   "user": "每日简报",
@@ -32,6 +66,23 @@
   "brief_date": "2026-12-10",
   "brief_key": "ai",
   "added_at": "2026-12-09T23:46:11.939609+00:00"
+ },
+ {
+  "id": "brief-robot-2026-12-10-06",
+  "kind": "brief-item",
+  "user": "每日简报",
+  "name": "每日简报",
+  "category": "机器人",
+  "title": "灵巧手公司 Hyperhands 在迪拜 GITEX 正式发布腱绳驱动 F1 手：37 个自由度、19 个主动驱动，手部重 300 克，公司称单根腱绳约 3 分钟可更换",
+  "summary": "Humanoids Daily 12 月 9 日报道（文末标注为与 Hyperhands 的付费合作），蓝思科技投资的灵巧手厂商 Hyperhands 在迪拜 GITEX Global 正式发布腱绳驱动的 F1 灵巧手。F1 今年 8 月曾在国内预览，GITEX 是它首次正式公开发布。报道给出的参数是：37 个自由度，其中 19 个主动驱动，手部重 300 …",
+  "text": "Humanoids Daily 12 月 9 日报道（文末标注为与 Hyperhands 的付费合作），蓝思科技投资的灵巧手厂商 Hyperhands 在迪拜 GITEX Global 正式发布腱绳驱动的 F1 灵巧手。F1 今年 8 月曾在国内预览，GITEX 是它首次正式公开发布。报道给出的参数是：37 个自由度，其中 19 个主动驱动，手部重 300 克，抓握负载 20 公斤。\n\n结构上，F1 不用常见的销轴关节，而是采用公司所称的“无销轴仿生关节”，关节面像人的指关节一样相互滚动，公司称这能减少磨损；腱绳从装在前臂的驱动器引出，单根腱绳约 3 分钟可更换。公司给出的可靠性口径是平均无故障时间至少 5000 小时、运行 100 万次循环。联合创始人兼首席商务官 Ryan Zhan 在 12 月 9 日的主舞台演讲中提出，能量产的灵巧手要满足三条：适合真实场景的类人形态、工程可靠性高、便于 AI 学习。报道还写到，更轻的连杆驱动 L1 手每只售价数千元人民币，已在向产线批量交付。以上参数和寿命口径均来自公司。\n\n选题角度：灵巧手的竞争正在从“有多少个自由度”转向“坏了多久能修好”。适合和 12 月 8 日简报写过的 SCHUNK 分拆公司 TACTILIA“手指可现场更换”放在一起，写一篇维护成本决定灵巧手能不能进产线。\n\n来源：[Humanoids Daily](https://www.humanoidsdaily.com/features/hyperhands-f1-tendon-driven-dexterous-hand-gitex-dubai)",
+  "created_at": "2026-12-10T00:05:15.000Z",
+  "metrics": {},
+  "media": [],
+  "url": "https://www.humanoidsdaily.com/features/hyperhands-f1-tendon-driven-dexterous-hand-gitex-dubai",
+  "brief_date": "2026-12-10",
+  "brief_key": "robot",
+  "added_at": "2026-12-09T23:50:10.413124+00:00"
  },
  {
   "id": "brief-auto-2026-12-10-08",
@@ -83,6 +134,23 @@
   "brief_date": "2026-12-10",
   "brief_key": "ai",
   "added_at": "2026-12-09T23:46:11.939609+00:00"
+ },
+ {
+  "id": "brief-robot-2026-12-10-02",
+  "kind": "brief-item",
+  "user": "每日简报",
+  "name": "每日简报",
+  "category": "机器人",
+  "title": "大晓机器人开源开悟世界模型 3.2：用 20 万小时第一视角视频预训练，公司称真机少样本平均成功率由 46.4% 升至 75.0%，陌生技能只看一条人类演示视频可由 0% 升至 70%",
+  "summary": "12 月 9 日，上海证券报、大模型之家等报道，大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2）。公司称它是“具身行业首个为物理智能体原生设计的世界动作基础模型”，在双脑协同架构中作为端侧执行的 System 1，实时闭环运行。研究团队构建了包含 22.9 亿条动作指令的分层指令树，并在 20 万小时第一视角视频上做规模化预训练；上线首日，沐…",
+  "text": "12 月 9 日，上海证券报、大模型之家等报道，大晓机器人发布并开源开悟世界模型 3.2（Kairos 3.2）。公司称它是“具身行业首个为物理智能体原生设计的世界动作基础模型”，在双脑协同架构中作为端侧执行的 System 1，实时闭环运行。研究团队构建了包含 22.9 亿条动作指令的分层指令树，并在 20 万小时第一视角视频上做规模化预训练；上线首日，沐曦、华为云、海光、壁仞、阿里云等完成 Day-0 适配。\n\n公司给出的真机成绩（均为自报）：在配备 O6 灵巧手的宇树 G1 上，第一视角预训练从 5 万小时扩到 20 万小时，十项操作与全身任务的少样本平均成功率从 46.4% 升至 75.0%；面对陌生技能，在语言指令外补充 1 条人类示范视频，“倒咖啡”的成功率由 0% 升至 70%，“用香蕉把苹果扫进簸箕”由 10% 升至 42%。端云协同方面，76.4% 的执行回合全程由端侧独立完成，23.6% 的回合按需调用 GPT-6 Astra 纠偏；与 GPT-6 Astra 全托管方案相比，公司称任务完成时间加速 7.2 倍、Token 调用量降低 13.8 倍。端侧方面，在 NVIDIA Jetson AGX Thor 上单次动作块推理平均耗时约 100 毫秒。榜单方面，公司称在 LIBERO-Plus、RoboTwin 2.0、RoboCasa50、WorldFailBench 和 PAI-Bench-G 五项评测中领先。\n\n选题角度：昨天的主线是“出货”和“真干活”的差距，今天的技术答案集中在数据效率上——12 月 8 日简报写过千寻 Spirit v1.8 用十分之一的数据做到更低误差。可以写成一篇：机器人公司为什么开始比“每一小时数据能学到多少”。\n\n来源：[上海证券报 / 新浪财经](https://finance.sina.com.cn/roll/2026-12-09/doc-inkcqeic0008824.shtml)｜[大模型之家](http://damoai.com.cn/archives/20504)｜[Wisevoter](https://wisevoter.com/world/2026/12/09/ace-robotics-kairos-3-2-open-source-model)",
+  "created_at": "2026-12-10T00:02:30.000Z",
+  "metrics": {},
+  "media": [],
+  "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcqeic0008824.shtml",
+  "brief_date": "2026-12-10",
+  "brief_key": "robot",
+  "added_at": "2026-12-09T23:50:10.413124+00:00"
  },
  {
   "id": "brief-ai-2026-12-10-07",
@@ -204,6 +272,23 @@
   "added_at": "2026-12-09T23:46:11.939609+00:00"
  },
  {
+  "id": "brief-robot-2026-12-10-05",
+  "kind": "brief-item",
+  "user": "每日简报",
+  "name": "每日简报",
+  "category": "机器人",
+  "title": "日本 Enactic 与护理机构 Nichii Gakkan 签约：合作开发人形护理助手 Ena，2027 年起准备在护理机构试用测试版",
+  "summary": "The AI Insider 12 月 9 日报道，日本机器人初创公司 Enactic 与护理服务商 Nichii Gakkan 签署合作备忘录，共同开发人形护理助手机器人“Ena”，目标是承担护理机构里的日常杂务，让护理人员把时间留给直接照护。Enactic 称，Ena 面向洗衣、清洁、物品搬运、餐食相关工作和物资补充等任务。",
+  "text": "The AI Insider 12 月 9 日报道，日本机器人初创公司 Enactic 与护理服务商 Nichii Gakkan 签署合作备忘录，共同开发人形护理助手机器人“Ena”，目标是承担护理机构里的日常杂务，让护理人员把时间留给直接照护。Enactic 称，Ena 面向洗衣、清洁、物品搬运、餐食相关工作和物资补充等任务。\n\n双方 11 月已在千叶县一家护理机构做了首次现场调研，了解日常运营并收集护理人员反馈，接下来计划把调研扩展到更多机构，并考虑机器人演示和测试版试用。Nichii Gakkan 在日本运营约 1900 个居家和机构护理服务网点。Enactic 称已与日本 150 多家护理服务商合作，自 2026 年 6 月起在护理机构做现场测试，并用 2025 年发布的全开源双臂平台 OpenArm 采集机器人与物体接触的数据；2027 年起计划推进进一步测试和 Ena 测试版的试用导入。Enactic 成立于 2025 年 7 月，总部在东京。\n\n选题角度：护理是人形机器人最常被提到的刚需场景之一，但这条合作目前停在调研和备忘录。可以写成一篇：护理机构愿意让机器人做什么、不愿意让它碰什么。\n\n来源：[The AI Insider](https://theaiinsider.tech/2026/12/09/japans-enactic-nichii-gakkan-partner-to-develop-humanoid-robot-for-elder-care/)｜[Enactic 新闻稿（PR TIMES）](https://prtimes.jp/main/html/rd/p/000000010.000166268.html)",
+  "created_at": "2026-12-09T23:57:31.000Z",
+  "metrics": {},
+  "media": [],
+  "url": "https://theaiinsider.tech/2026/12/09/japans-enactic-nichii-gakkan-partner-to-develop-humanoid-robot-for-elder-care/",
+  "brief_date": "2026-12-10",
+  "brief_key": "robot",
+  "added_at": "2026-12-09T23:50:10.413124+00:00"
+ },
+ {
   "id": "brief-ai-2026-12-10-09",
   "kind": "brief-item",
   "user": "每日简报",
@@ -221,6 +306,23 @@
   "added_at": "2026-12-09T23:46:11.939609+00:00"
  },
  {
+  "id": "brief-robot-2026-12-10-04",
+  "kind": "brief-item",
+  "user": "每日简报",
+  "name": "每日简报",
+  "category": "机器人",
+  "title": "Reflection Robotics 走出隐身并完成 1200 万美元种子轮：RM-1 让工厂已有的机械臂从一次人工示范学会精密装配，公司称新任务首日成功率可超过 99%",
+  "summary": "citybiz 12 月 9 日报道，Reflection Robotics 走出隐身，完成 1200 万美元种子轮，由 Cota Capital 和 Fusion Fund 共同领投，Flying Fish Ventures、Automotive Ventures、Digital Garage、BridgeX Ventures 参投，并推出机器人基础模型 …",
+  "text": "citybiz 12 月 9 日报道，Reflection Robotics 走出隐身，完成 1200 万美元种子轮，由 Cota Capital 和 Fusion Fund 共同领投，Flying Fish Ventures、Automotive Ventures、Digital Garage、BridgeX Ventures 参投，并推出机器人基础模型 RM-1。创始团队来自英伟达、Meta 和 Google Brain；联合创始人兼首席执行官 Arsalan Mousavian 曾在英伟达工作七年，搭建其机器人抓取研究。\n\nRM-1 面向工厂已经装好的工业机械臂，不卖人形整机。公司的说法是：操作员示范一次任务，系统随后用不到 30 分钟自动补充数据，当天就能让新任务投入运行，无需定制编程；模型在设备本地运行，不需要联网。公司称 RM-1 在新任务上首日成功率可超过 99%，能保持亚毫米级公差，完成多步骤装配。报道同时提到，公司称一个复杂的传统自动化项目，单个流程可能耗时最长 12 个月、花费超过 100 万美元。这些都是公司口径，报道没有给出客户名称或第三方测试。\n\n选题角度：人形机器人还在争论能不能上岗，这家公司绕开整机，直接给存量机械臂换“大脑”。适合写成一篇：工厂自动化的下一个增量，是不是来自让产线工人自己教会机器人。\n\n来源：[citybiz](https://www.citybiz.co/article/944332/reflection-robotics-raises-12-million-to-teach-factory-robots-new-assembly-tasks-in-a-day/)",
+  "created_at": "2026-12-09T23:56:03.000Z",
+  "metrics": {},
+  "media": [],
+  "url": "https://www.citybiz.co/article/944332/reflection-robotics-raises-12-million-to-teach-factory-robots-new-assembly-tasks-in-a-day/",
+  "brief_date": "2026-12-10",
+  "brief_key": "robot",
+  "added_at": "2026-12-09T23:50:10.413124+00:00"
+ },
+ {
   "id": "brief-auto-2026-12-10-04",
   "kind": "brief-item",
   "user": "每日简报",
@@ -236,6 +338,23 @@
   "brief_date": "2026-12-10",
   "brief_key": "auto",
   "added_at": "2026-12-09T23:45:28.379003+00:00"
+ },
+ {
+  "id": "brief-robot-2026-12-10-01",
+  "kind": "brief-item",
+  "user": "每日简报",
+  "name": "每日简报",
+  "category": "机器人",
+  "title": "银河通用全球生态大会：首次揭晓新一代全尺寸人形机器人，称工业机器人累计全自主作业 100 万小时、落地 500 个工业场景；王鹤预计 2028 年迎来具身智能“ChatGPT 时刻”",
+  "summary": "12 月 9 日，银河通用 2026 全球生态大会在北京举行，主题为“万有引力·共赢下一个十年”。澎湃新闻、证券日报、北京商报等作了报道。大会尾声，董事长尹方鸣与创始人兼首席技术官王鹤共同揭晓新一代全尺寸人形机器人；北京商报写到，官方没有提及这台机器人的具体名称，也没有公布身高、负载等参数。",
+  "text": "12 月 9 日，银河通用 2026 全球生态大会在北京举行，主题为“万有引力·共赢下一个十年”。澎湃新闻、证券日报、北京商报等作了报道。大会尾声，董事长尹方鸣与创始人兼首席技术官王鹤共同揭晓新一代全尺寸人形机器人；北京商报写到，官方没有提及这台机器人的具体名称，也没有公布身高、负载等参数。\n\n产业数字方面，银河通用披露，其工业机器人累计全自主作业时长达到 100 万小时，已在 500 个工业场景落地，任务完成度与稳定交付表现达 99%；展示的应用方包括宁德时代、西门子。零售侧，新一代银河太空舱 Galbot Store Plus+ 发布，银河太空舱目前覆盖全国 60 座城市、超过 230 个点位。这些都是公司口径。\n\n技术发布包括：AstraBrain URA 跨本体自适应真机强化学习算法，公司称通过真机上的少量运动数据，自动学习机器人本体与仿真模型之间的动力学差异，把复杂舞蹈动作的调试周期从数周缩短到 10 分钟以内；以及智能体 AstraBrain Agent 和开发平台银河七巧 Kitt，运营人员可以用自然语言配置机器人行为。王鹤表示，“今天困住我们进家的不是能力，而是学习这些任务需要的成本”，并预计 2028 年将迎来具身智能的“ChatGPT 时刻”。尹方鸣判断，“从千台验证走向万台交付的拐点很快就要来了，别人眼中的 10 年周期，在这里也许就是 3 到 5 年时间”。\n\n选题角度：昨天简报写过专家判断——已出货人形约八成用于数据积累、教育和商演。银河通用这次拿出来的是“100 万小时自主作业”，可以追问：这个时长对应多少台机器人、多少个班次，能不能和出货量对上。\n\n来源：[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_34662499)｜[证券日报 / 新浪财经](http://finance.sina.com.cn/jjxw/2026-12-09/doc-inkcpxyz6297962.shtml)｜[北京商报 / 网易](https://www.163.com/dy/article/LDO56M130519DFFO.html)",
+  "created_at": "2026-12-09T23:54:15.000Z",
+  "metrics": {},
+  "media": [],
+  "url": "https://www.thepaper.cn/newsDetail_forward_34662499",
+  "brief_date": "2026-12-10",
+  "brief_key": "robot",
+  "added_at": "2026-12-09T23:50:10.413124+00:00"
  },
  {
   "id": "brief-auto-2026-12-10-02",
