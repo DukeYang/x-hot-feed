@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · AI</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Thu, 10 Dec 2026 23:46:48 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Thu, 10 Dec 2026 23:49:13 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[AI] Claude Duet 结束研究预览：主动检查邮件和日历、不等被叫就接手任务，向 150 多个国家的 Pro、Max、Ultra 和 Team 用户开放</title><link>https://claude.com/changelog/claude-duet-out-of-research-preview</link><guid isPermaLink="true">https://claude.com/changelog/claude-duet-out-of-research-preview</guid><category>AI</category><author>每日简报</author><pubDate>Fri, 11 Dec 2026 00:05:58 +0000</pubDate><description><![CDATA[<p>12 月 10 日，Anthropic 在更新日志和官方文章中宣布，主动型工作智能体 Claude Duet 结束研究预览，不再需要候补名单。它面向 Pro、Max、Ultra 和 Team 订阅用户，覆盖 iOS、Android、Mac 和网页，可在 150 多个国家使用；欧洲经济区、英国和瑞士暂未开放，官方称正在准备。Team 计划于 12 月 17 日开启，所有者可以提前打开或保持关闭。企业版可通过客户团队申请私测。<br>
 官方介绍，Duet 是独立应用。它会全天检查已连接的工具，如邮件和日历，并在用户没有提出要求时接手任务：提议下次客户通话的时间、做一份一直拖着的幻灯片，或根据会议记录做网站更新的原型。它默认运行在 Claude Opus 5.5 上，在云端有自己的电脑和浏览器，用户不在时也能继续工作。每天早上它会发一份简短简报，可能包括当日优先事项、夜间更新和会议准备。官方称，相比研究预览，现在这一版能把更多工作做完、更少打断用户、与其他 Claude 产品结合更深，也更透明地展示自己在做什么。它在开始邮件、日历和文档相关工作前，请求许可的次数减少了约三分之一；发送邮件、付款等重要操作前，它被设计为先征得同意，但执行用户已安排的定时任务时，不一定每次都先问。<br>
 选题角度：个人智能体的卖点，从“你问它答”变成“它先来找你”。可以和谷歌企业 Gemini 智能体、Meta Muse 放在一起，比较谁在抢“不等指令就开工”的工作入口。注意它尚未进入欧洲经济区、英国和瑞士。<br>
