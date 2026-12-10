@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · AI</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Wed, 09 Dec 2026 23:50:10 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Thu, 10 Dec 2026 23:43:28 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[AI] OpenAI 发布技术报告：一次 ChatGPT 或 Codex 查询的用电量中位数 0.33 瓦时，数据中心用水中位数 0.002 毫升</title><link>https://openai.com/index/how-much-water-and-electricity-does-ai-use/</link><guid isPermaLink="true">https://openai.com/index/how-much-water-and-electricity-does-ai-use/</guid><category>AI</category><author>每日简报</author><pubDate>Thu, 10 Dec 2026 00:05:41 +0000</pubDate><description><![CDATA[<p>12 月 9 日，OpenAI 发布报告《AI 用多少水和电？》，基于 2026 年 7 月真实请求和处理这些请求的数据中心记录，估算 ChatGPT 和 Codex 回答一次查询所用的水电和温室气体排放。OpenAI 称，据其所知，这是业内第一份同时报告数据中心自身用水和为这些电力发电所用水的研究。一次查询包括回答它所需的全部步骤，如多次检索、图像和音频，以及冷却和备用设备。<br>
 用电：中位数 0.33 瓦时，约等于一台电视开 15 秒；平均数 2.9 瓦时。OpenAI 解释，平均数和中位数差距大，是因为少数长时间、高负荷的任务拉高了平均，例如让 Codex 根据实验数据挑选候选药物。<br>
 用水：数据中心自身用水中位数 0.002 毫升，平均 0.97 毫升；为发电而消耗的水（仅美国站点）中位数 0.91 毫升，平均 11 毫升。排放（仅美国站点）：中位数 0.15 克二氧化碳当量。<br>
