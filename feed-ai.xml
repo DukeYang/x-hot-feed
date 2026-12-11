@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · AI</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Fri, 11 Dec 2026 23:42:02 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Fri, 11 Dec 2026 23:44:26 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[AI] Google DeepMind 发布 CANOS-PST 与 CANOS-Switch：在模拟电网中用毫秒级计算寻找缓解拥堵的方案，官方称可比传统优化快 2 到 3 个数量级</title><link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</link><guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/</guid><category>AI</category><author>每日简报</author><pubDate>Sat, 12 Dec 2026 00:06:01 +0000</pubDate><description><![CDATA[<p>12 月 11 日，Google DeepMind 能源电网团队发布两个机器学习模型 CANOS-PST 和 CANOS-Switch，用于帮助电网运营商缓解输电拥堵。官方写道，用电需求增长时，问题往往不是发电不足，而是输电容量不够把电力送到需要的地方。线路超过承载限度就会过热，即使只有一条线路过载，也会威胁整个电网，因此运营商常通过调整电厂出力来处理。<br>
 成本：官方称，2025 年美国电网拥堵成本超过 170 亿美元，2024 年欧洲拥堵管理成本估计达到 89 亿欧元，消费者通常通过电费或供电合同中的溢价承担。<br>
 两个模型分别针对移相变压器和变电站开关。它们用图神经网络配合内嵌的可微分潮流求解器，输入电网某一时刻的状态，预测物理上可行的控制设置。测试使用模拟真实美国输电网络的合成数据，以及 ARPA-E 电网优化竞赛数据。在一个拥有一千多个变电站、数千条线路和 29 台移相变压器的合成网络上，CANOS-PST 将线路过载总量降低 31%，与传统优化器相当，但速度快 2 到 3 个数量级。官方的表述是这些模型“可以”帮助运营商，结果来自模拟，不是已经接入真实电网调度的运行数据。<br>
