@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sat, 12 Dec 2026 23:48:23 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sat, 12 Dec 2026 23:50:22 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] 财联社：部分大模型企业尚未公开具身智能布局，已先向数据供应商提出需求；全身移动操作数据更受关注</title><link>https://finance.sina.cn/stock/jdts/2026-12-12/detail-inkcwvmx2741605.d.html</link><guid isPermaLink="true">https://finance.sina.cn/stock/jdts/2026-12-12/detail-inkcwvmx2741605.d.html</guid><category>机器人</category><author>每日简报</author><pubDate>Sun, 13 Dec 2026 00:05:19 +0000</pubDate><description><![CDATA[<p>财联社 12 月 12 日 21 时 37 分报道（记者汪斌），采访来自第七届中国机器人行业年会期间。做触觉感知的他山科技市场及生态副总裁付宜晖说：“现在陆续有很多大语言模型厂商的需求，所以这个量一下变得更大了。”他表示，公司早期的数据采集需求主要来自人形机器人和具身智能厂商，如今扩展到大语言模型企业，部分企业在公开布局前已开始接洽数据需求。</p>
 <p>报道还提到：</p>
 <ul><li>超维动力联合创始人兼 CEO 喻杰称，大模型基座团队是另一类明显的数据需求方；固定位置、桌面级的第一视角操作数据已经较多，部分客户需求减弱，能支持全身移动与操作的数据受到更多关注。</li><li>青瞳视觉市场总监曾婷称，客户需求正从单一运动信息扩展到人体骨骼、手部动作、物体位姿、多视角视频和触觉等多模态数据。</li><li>截至 12 月 11 日，DeepSeek 官方招聘页上有“具身研发工程师”“多模态理解（数据/算法/具身）研究员”等岗位。</li><li>临界点首席具身算法科学家黄碧丹分享了用通用大模型驱动灵巧手的初步尝试：在一系列辅助下完成了把红色小盒子放进另一个盒子，但多次尝试仍未能拿起镊子夹豆子。她借此说明，通用大模型理解指令的能力要转化为稳定的精细操作，仍需专门的灵巧操作模型和底层控制。</li></ul>
