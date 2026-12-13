@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · AI</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sun, 13 Dec 2026 23:49:37 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sun, 13 Dec 2026 23:58:25 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[AI] 《韩国经济日报》：微软釜山第三个 AI 数据中心未通过电网影响评估，据报内部考虑转向日本等地；微软未置评</title><link>https://mlq.ai/news/microsoft-reportedly-weighs-japan-after-its-busan-ai-data-center-stalls/</link><guid isPermaLink="true">https://mlq.ai/news/microsoft-reportedly-weighs-japan-after-its-busan-ai-data-center-stalls/</guid><category>AI</category><author>每日简报</author><pubDate>Mon, 14 Dec 2026 00:07:32 +0000</pubDate><description><![CDATA[<p>MLQ 援引《韩国经济日报》12 月 13 日报道称，微软计划在釜山江西区建设的第三个 AI 数据中心，规模 125 兆瓦，尚未通过韩国的电网影响评估。报道援引未具名的业界和政府消息人士称，微软内部正在考虑搁置这次扩建，把投资转向日本或其他邻国。微软已在釜山运营两座数据中心，合计约 85 兆瓦，据报曾计划把釜山地区扩成最高 400 兆瓦的集群。<br>
 背景：报道称，韩国 11 月全面实施的电网影响评估满分为 100 分，其中 45 分是开发商认为标准模糊的非技术指标，例如电力自给、经济社会贡献和国家政策贡献。报道没有微软的回应，公司也没有宣布调整韩国计划。</p>
 <p>选题角度：AI 数据中心的瓶颈正在从芯片转向电网审批。可以和得州、其他地区的数据中心并网排队问题放在一起，看电力如何决定算力落在哪里。<br>

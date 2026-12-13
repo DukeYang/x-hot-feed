@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sun, 13 Dec 2026 23:49:37 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sun, 13 Dec 2026 23:58:25 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] ATEC2026 香港山地机器人挑战赛落幕：清华智能产业研究院青岚战队的四足机器人以 270.83 分夺冠，获 15 万美元奖金</title><link>https://finance.sina.com.cn/roll/2026-12-13/doc-inkczesv2031453.shtml</link><guid isPermaLink="true">https://finance.sina.com.cn/roll/2026-12-13/doc-inkczesv2031453.shtml</guid><category>机器人</category><author>每日简报</author><pubDate>Mon, 14 Dec 2026 00:03:31 +0000</pubDate><description><![CDATA[<p>中新社 12 月 13 日报道：12 月 12 日至 13 日，第六届 ATEC 科技精英赛“人工智能与机器人真实世界极限挑战”在香港麦理浩径附近的山地举行，来自全球的 20 支队伍参赛，清华大学智能产业研究院青岚战队夺冠。</p>
 <p>赛事要求机器人全程无遥控，在 60 分钟内完成约 1 公里的户外环线，应对坡道、楼梯、草地、鹅卵石等地形；另设模拟灭火项目，机器人需收集灭火砂石并投放，扑灭仿真火源。报道称，青岚战队在复杂越障赛段取得 115 分的高分，是夺冠关键。队员王思淼对中新社说，雨天登上高台是最大难点，仿真模型和现场实物存在差异，地面湿滑也增加了难度；他认为团队的优势在于机器人的行进速度和硬件防水能力。香港中文大学教授刘云辉在闭幕式上表示，本届参赛队伍的表现较去年明显提升。</p>
 <p>选题角度：实验室里能反复预演的任务，到了雨天、湿滑的山地会暴露出差距。可以写成一篇：为什么越来越多比赛把机器人放到真实户外，山地考场考出了什么。</p>
