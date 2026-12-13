@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · AI</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sat, 12 Dec 2026 23:50:22 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sun, 13 Dec 2026 23:47:00 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[AI] GitHub：决策模型在 Copilot SDK 和所有客户端进入公开预览，一次调用返回结构化答案和各选项概率</title><link>https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/</link><guid isPermaLink="true">https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/</guid><category>AI</category><author>每日简报</author><pubDate>Sun, 13 Dec 2026 00:04:49 +0000</pubDate><description><![CDATA[<p>GitHub 更新日志 12 月 12 日宣布，决策模型已在 Copilot SDK 和所有客户端进入公开预览。官方称，智能体和自动化流程常常需要快速完成分类或路由判断，例如判断一个 issue 是否需要升级、选择工具或工作流、给输出打分，而不必花一整轮对话。决策模型回答结构化的是非、多选和评分问题，一次返回每个答案的概率。<br>
 Copilot SDK 提供 <code>decisions.ask</code>，可基于共享上下文在一次请求中提出最多 32 个结构化问题；任何 Copilot 客户端或工作流也可以通过 <code>copilot -p</code> 配合 <code>--decision</code> 无界面调用。GitHub 列出的可发现模型包括 <code>gpt-6-luna-decisions</code> 和 <code>microsoft-decision-1-1</code>；决策模型不会出现在交互式模型选择器中，面向所有 Copilot 计划的程序化调用。官方没有公布单独价格和独立评测。<br>
 选题角度：模型的判断开始变成程序可以直接读取的接口，而不是一段需要再解析的文字。适合开发者向选题，但能否用来触发业务动作，要看概率是否可靠。<br>
