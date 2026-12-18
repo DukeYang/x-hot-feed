@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Thu, 17 Dec 2026 23:51:04 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Fri, 18 Dec 2026 23:41:32 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] 中科硅纪灵巧手抓取系统挑战吉尼斯纪录：1 小时内抓取 869 次、成功 846 次，成功率 97.35%；公司称灵巧手年产能已达 3 万只</title><link>http://finance.sina.com.cn/stock/t/2026-12-17/doc-inkemqfs0982850.shtml</link><guid isPermaLink="true">http://finance.sina.com.cn/stock/t/2026-12-17/doc-inkemqfs0982850.shtml</guid><category>机器人</category><author>每日简报</author><pubDate>Fri, 18 Dec 2026 00:07:59 +0000</pubDate><description><![CDATA[<p>环球网 12 月 17 日 15 时 22 分报道：12 月 16 日，中科硅纪搭建的一套由灵巧手与机械臂构成的高速自主抓取系统，向吉尼斯世界纪录发起挑战。</p>
 <ul><li><strong>结果</strong>：3600 秒内执行抓取 869 次，成功 846 次，成功率 97.35%；最快 2.48 秒一次。去掉人工上下料时间后，平均净速度 3.92 秒一次。RobotToday 援引机器人大讲堂报道称，这项纪录针对的是“多指机器手一小时内搬运包装产品最多次数”，挑战目标为 700 次。</li><li><strong>技术</strong>：系统用 RGBD 视觉识别物体和可抓取位置，生成灵巧手抓取姿态，再做碰撞检测和机械臂运动规划；末端是多指灵巧手，而不是二指夹爪或吸盘。</li><li><strong>产能</strong>：RobotToday 援引的报道称，公司称截至 12 月灵巧手年产能达到 3 万只，当月产量约 2700 只，年内客户主要处于验证和小批量试用阶段。</li><li>环球网的报道写的是“发起这项挑战”，没有明确写吉尼斯已正式颁发纪录证书。</li></ul>
 <p>选题角度：灵巧手过去比的是自由度和像不像人手，这次比的是一小时能干多少次活。可以写成一篇：灵巧手从“能抓”到“抓得快”，离产线节拍还有多远。</p>
