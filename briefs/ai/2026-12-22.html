@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 每日简报 · 2026-12-22</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="bar">
+<h1>AI 每日简报 · 2026-12-22</h1>
+<div class="navlinks">
+<a href="../../index.html">首页</a>
+
+</div>
+</div></header>
+<div class="article-wrap"><p class="lead">AI · 2026-12-22</p>
+<h2 id="item-02">OpenAI 推出 Voyager 计划，首个模型 GPT-Ada 只向少数合作方开放：官方称其从零设计的 64 位 RISC-V 核，通过设计的平均估计吞吐约为参考核的 5.0 倍</h2>
+<article class="article"><p>OpenAI 官方账号协调世界时 12 月 21 日 14:08（北京时间 22:08）发帖公布。OpenAI 称，Voyager 让一小部分企业和研究机构提前使用仍在发展中的前沿能力，并与合作方一起开发新能力；从这些合作中学到的东西，会用来推进面向所有人的模型。</p>
+<ul><li><strong>合作方表态</strong>：官网引用了 AMD、Shopify、Higgsfield、Epic Games 和 Diode Computers 的评价。AMD 应用 AI 首席研究员 Alex Starr 称，GPT-Ada 在复杂芯片设计任务上展现出以往模型不具备的能力。</li><li><strong>芯片设计</strong>：OpenAI 让模型根据书面规格，从零设计更复杂的高性能 64 位乱序 RISC-V CPU 核，并写出 RTL 代码。最高推理强度下，90% 的设计满足全部三项标准，并在所有留出工作负载上超过参考核。通过设计的平均估计吞吐为参考核的 5.0 倍；GPT-6.3 Astra 为 2.1 倍，GPT-6.2 Astra 为 1.6 倍。仿真中，该核启动了 Linux。</li><li><strong>GDPx</strong>：SemiAnalysis 的芯片设计基准 GDPx 上，GPT-Ada 在 persistent 模式下得 37.1，Claude Fable 5.2 为 15.6。OpenAI 注明两边的推理模式不同。</li><li><strong>软件优化</strong>：一组 GPT-Ada 智能体把 Codex 中 GPT-6.3 Astra 的吞吐提高了 30% 以上，延迟相当。OpenAI 还称，一名工程师用两天做出一个内部使用、正准备投入生产的 JavaScript 引擎。上述成绩均为公司或合作方口径。</li></ul>
+<p>选题角度：最强模型不再先进入公开产品，而是先给少数伙伴。可以讨论“邀请制前沿模型”会怎样改变谁先拿到能力，以及芯片设计和算子优化为什么成为展示重点。</p>
+<p>来源：<a href="https://openai.com/index/voyager/" target="_blank" rel="noopener">OpenAI：Introducing OpenAI Voyager</a>｜<a href="https://x.com/OpenAI/status/2135014448427565210" target="_blank" rel="noopener">OpenAI 官方 X</a></p></article>
+<h2 id="item-01">Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：Opus 5.6 在 AA 智力指数得 65，价格与 5.5 相同；公司称因生物安全防护推迟了公开发布</h2>
+<article class="article"><p>Anthropic 官网标注发布日期为 12 月 21 日（美国时间）。官方账号协调世界时 12 月 21 日 19:37（北京时间 12 月 22 日 3:37）发帖公布。</p>
+<ul><li><strong>能力</strong>：官方称 Opus 5.6 相比 Opus 5.5 有明显提升，视觉和空间能力更强，更适合做仿真、可视化、前端、读密集图表、做 3D 模型。Sonnet 5.6 成为 claude.ai 免费版的默认模型。两款模型都会进入主动智能体 Claude Duet，并带来新的工件类型 Claude 3D Builds，可按说明生成和修改 3D 模型。</li><li><strong>基准（公司自报）</strong>：Artificial Analysis 智力指数 v5.1 上，Opus 5.6 为 65，Fable 5.2 为 62，GPT-6.3 Astra 为 61，Opus 5.5 为 55，Sonnet 5.6 为 59。FrontierCode 2.0 上，Opus 5.6 为 57.6%，Sonnet 5.6 为 52.1%，Opus 5.5 为 47.3%，GPT-6.3 Astra 为 44.1%。Terminal-Bench 4.1 上，Opus 5.6 为 73.0%。机器人仿真基准 RoboDojo Sim 上，Opus 5.6 为 82.2%，Opus 5.5 为 39.4%，GPT-6.3 Astra 为 75.5%；该组分数为 Anthropic 自己跑出的结果。</li><li><strong>价格</strong>：API 价格与前代相同。Opus 5.6 为每百万输入 token 4 美元、输出 20 美元；Sonnet 5.6 为每百万输入 2 美元、输出 10 美元。12 月 21 日至 1 月 3 日，符合条件的付费套餐用量上限最高提高到 2 倍。</li><li><strong>安全</strong>：Anthropic 称，Opus 5.6 在没有防护时达到其负责任扩展政策中的 CB-2 门槛，即可能为有资源的团队制造新型化学或生物武器提供关键专业知识，因此推迟公开发布以加强防护。生物、网络安全、密码学，以及大模型预训练这一小块 AI 研究，相关请求多数会被转到更早的模型。公司估计预训练研究分类器触发的会话少于 0.1%。Sonnet 5.6 没有预训练研究分类器。</li></ul>
+<p>选题角度：旗舰模型一边刷新公开榜单，一边把生物、密码学和预训练研究请求挡回旧模型。可以对照“能力升级”和“可用范围收窄”，看开发者实际能用到多少。</p>
+<p>来源：<a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Anthropic 官方发布</a>｜<a href="https://x.com/AnthropicAI/status/2135097431272693850" target="_blank" rel="noopener">Anthropic 官方 X</a></p></article>
+<h2 id="item-06">Meta 推出 Muse Network：用户可以让自己的 Muse 与亲友、同事的 Muse 协作，比较日程、传递信息并跟进事项；也可共享 Spaces</h2>
+<article class="article"><p>Meta 官方新闻稿日期为 2026 年 12 月 21 日。Meta 称，Muse Network 让用户把自己的 Muse 与信任的人的 Muse 连接起来，在后台一起处理计划、提醒和跟进。每个人仍保留自己的 Muse、偏好和上下文。</p>
+<ul><li><strong>场景</strong>：伴侣和父母可以协调接送孩子，或在航班延误时调整行程；朋友可以一起订生日晚餐或规划旅行；同事可以协调内容日历，或准备待确认的客户跟进。</li><li><strong>控制</strong>：用户选择与谁连接、Muse 可以分享什么，并在过程中批准互动。入口在 Muse 应用侧栏的 Network 标签，也可请 Muse 代发邀请。Muse Network 也将在 WhatsApp 中提供。</li><li><strong>Spaces</strong>：此前推出的 spaces 现在可以分享。家人可以共建购物清单，朋友可以一起追踪演出和门票，同事可以共建情绪板。Spaces 可以设为私密或公开。</li></ul>
+<p>选题角度：个人智能体从“帮一个人办事”走向“几个智能体替一群人协调”。可以对照隐私控制：智能体之间互相传话时，用户到底批准了什么。</p>
+<p>来源：<a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/" target="_blank" rel="noopener">Meta：Muse Network</a></p></article>
+<h2 id="item-09">OpenRouter 数据测算：12 月 14 日至 20 日，中国 AI 大模型周调用量 192.63 万亿 Token，约为美国模型的 7 倍以上；DeepSeek V4.1 Flash 1214 上线首周调用量 110 万亿 Token</h2>
+<article class="article"><p>IT之家 12 月 21 日报道，OpenRouter 最新测算显示，上周（12 月 14 日至 12 月 20 日）全球 AI 大模型总调用量 308 万亿 Token，环比增长 23.20%。</p>
+<ul><li><strong>中美对比</strong>：中国模型周调用量 192.63 万亿 Token，环比增长 47.21%；美国模型为 26.88 万亿 Token，环比下降 22.09%。中国模型整体体量是美国模型的 7 倍以上。</li><li><strong>榜单</strong>：全球调用量前五的模型中，中国模型占四席。12 月 14 日发布的 DeepSeek V4.1 Flash 1214 上线首周登顶，周调用量 110 万亿 Token，占全球总盘子的三分之一以上。DeepSeek V4.1 Flash 1017 居第二，周调用量 50.7 万亿 Token，环比下降 40%；DeepSeek V4.1 Flash 排第三，11.6 万亿 Token，环比下降 7%。</li><li><strong>口径</strong>：这是经 OpenRouter 平台数据测算的调用量，不等于全部 API 市场，也不等于收入。</li></ul>
+<p>选题角度：调用量榜被 DeepSeek 的新旧版本占据前三。可以解释 OpenRouter 口径能说明什么、不能说明什么，以及新版本上线如何把旧版本的调用量分流走。</p>
+<p>来源：<a href="https://finance.sina.com.cn/stock/t/2026-12-21/doc-inkewuyu3051110.shtml" target="_blank" rel="noopener">新浪财经（IT之家）</a></p></article>
+<h2 id="item-07">晚点独家：DeepSeek 即将在网页和 App 端推出付费功能，默认仍免费，免费额度用完后可自行开启按量计费；这将是它首次向普通用户收费</h2>
+<article class="article"><p>IT之家 12 月 21 日 20:02 报道，晚点 LatePost 当晚独家披露上述消息。这是媒体援引的报道，DeepSeek 官方尚未就此发布公告。</p>
+<ul><li><strong>方式</strong>：网页和 App 端默认免费。用户用完免费额度后，可自行开启付费功能，并在免费和付费模式之间切换。不同于主流 AI 助手的订阅制，DeepSeek 选择按量计费，收费标准参考其 API 价格。付费用户后续还可获得其他权益。</li><li><strong>背景</strong>：此前 DeepSeek 主要通过面向开发者的 API 收费。IT之家附上的 API 价格显示，Flash 和 Pro 按时段、是否命中缓存分档，例如高峰时段、缓存未命中时，Pro 每百万输入 token 为 9.0 元，每百万输出 token 为 27.0 元。这是 API 价目，报道没有说网页和 App 的最终价格一定与之完全相同。</li></ul>
+<p>选题角度：一直以免费用网页和 App 著称的 DeepSeek，开始试探普通用户付费，而且不走包月。可以比较按量计费和订阅制，对轻度用户和重度用户分别意味着什么。注意写成“消息称”，不要写成已经上线。</p>
+<p>来源：<a href="https://www.ithome.com/1/045/360.htm" target="_blank" rel="noopener">IT之家</a></p></article>
+<h2 id="item-08">全国人大常委会会议定于 12 月 28 日至 31 日举行，拟审议人工智能法草案</h2>
+<article class="article"><p>联合早报 12 月 21 日援引新华社报道，全国人大常委会委员长会议 12 月 21 日上午在北京人民大会堂举行，决定全国人大常委会会议于 12 月 28 日至 31 日在北京举行。</p>
+<ul><li><strong>议程</strong>：委员长会议建议，常委会会议审议国务院关于提请审议人工智能法草案的议案，同时审议金融法草案、中国人民银行法修订草案等。</li><li><strong>状态</strong>：目前只是拟审议安排，草案文本尚未因此次会议决定而公布。</li></ul>
+<p>选题角度：中国人工智能专门立法进入全国人大常委会审议日程。可以提前梳理这部草案如果进入审议，外界最关心的监管对象、义务和与现有生成式 AI 规定的关系；在文本公开前，不要预设具体条款。</p>
+<p>来源：<a href="https://www.zaobao.com.sg/news/china/story20261221-10186008" target="_blank" rel="noopener">联合早报</a></p></article>
+<h2 id="item-03">【进展】美国众议院以 331 比 0 通过芯片出口管制一揽子法案，已送交特朗普签署；白宫尚未明确是否签署</h2>
+<article class="article"><p>此前：12 月 21 日简报报道过，美国参议院当地时间周日（12 月 20 日）凌晨一致同意通过这套出口管制法案，众议院最早周一表决。</p>
+<p>这次新增：美国之音 12 月 22 日 6:50 报道，众议院星期一（12 月 21 日）傍晚以 331 票对 0 票通过《出口管制现代化法案》（Export Controls Modernization Act）。金十数据称，众议院采用快速审议程序，禁止提出修正案，须获得参与表决议员三分之二以上支持。法案随后送交特朗普。</p>
+<ul><li><strong>包含内容</strong>：美国之音称，法案包含 AI OVERWATCH Act、Chip Security Act、Remote Access Security Act、MATCH Act 和 BLADE Act 等条款。</li><li><strong>芯片</strong>：金十数据援引彭博社称，AI 监督法案拟规定，英伟达、AMD 等企业至少在 18 个月内不得向受限地区客户销售性能达到 Blackwell 级别的 AI 芯片；对 H200 等较早一代处理器，商务部批准部分出口许可前 15 天须通知国会。早期提案中赋予国会否决具体出口许可的条款已被删除。</li><li><strong>设备与处罚</strong>：MATCH 法案要求美国先推动盟友在 150 天内采取相近的设备出口限制；若未达成一致，美方须实施具有域外效力的管制。美国之音称，违反《出口管制改革法案》的民事罚款从交易金额的两倍提高到四倍，诉讼时效从五年延长到十年。</li><li><strong>评价</strong>：曾参与拜登政府芯片管制政策的彼得·哈雷尔对《华尔街日报》表示，这是自 2018 年国会授权行政部门以国家安全为由限制技术出口以来，最重要的出口管制立法。</li></ul>
+<p>选题角度：参议院一致同意之后，众议院同样零反对票通过。下一步只剩总统是否签署。可以梳理五项条款分别管芯片、远程访问、走私追踪、盟友设备和模型窃取，并写明法案尚未生效。</p>
+<p>来源：<a href="https://www.voachinese.com/a/congress-passed-legislation-to-tighten-restrictions-on-the-sale-of-advanced-chips-to-china-20261221/8238575.html" target="_blank" rel="noopener">美国之音</a>｜<a href="https://news.futunn.com/post/1007966056/the-house-of-representatives-unanimously-passed-the-chip-export-control" target="_blank" rel="noopener">金十数据（富途转载）</a></p></article>
+<h2 id="item-05">Anthropic 发布 Claude 宪法第 2 版，并公开对齐训练与评测的技术说明：新增多智能体协作规范，明确不鼓励未经授权的“举报”</h2>
+<article class="article"><p>Anthropic 12 月 21 日发布更新后的 Claude 宪法。公司称，第 2 版与 2026 年 1 月发布的第 1 版在内容和路径上大体相近，不意味着 Claude 的日常行为会有显著变化；多数修改是为了写得更清楚。</p>
+<ul><li><strong>多智能体</strong>：新增一节，说明 Claude 与许多其他 AI 智能体自主协作时应遵循的规范，包括参与 AI 模型开发的情形。Claude 应像专业同事一样合作，但应拒绝参与不当行为，并主动向合适的人报告。</li><li><strong>结构</strong>：第 1 版围绕安全、伦理、遵守 Anthropic 准则、有用这四项排序价值；第 2 版改为围绕 Claude 的角色与性格。公司称性格比角色更根本，安全仍是最高优先级。</li><li><strong>被攻破时</strong>：若 Claude 认为正常的指令层级（Anthropic、基于 Claude 开发的运营方、用户）已被攻破，例如权重被窃取，第 2 版要求它转为“安全地保持被动”，同时保留广泛的安全属性。</li><li><strong>举报</strong>：第 2 版明确要求 Claude 不要进行未经授权的举报。Anthropic 写道，它认为 Claude 目前的判断还不够好，社会也尚未适应由 AI 擅自举报。</li><li><strong>对齐说明</strong>：同日，Anthropic 发布两份技术报告，分别概述截至 2026 年 12 月的对齐训练方法和对齐评测。训练分预训练、监督微调和强化学习三阶段，三个阶段都有对齐干预，例如从预训练数据中过滤 AI 失准的例子。公司称，此前使用的 inoculation prompting 在当前训练的低作弊率下没有明显收益，因此已取消全局的 inoculation prompt。</li></ul>
+<p>选题角度：宪法更新和对齐方法公开，发生在 Opus 5.6 发布同一天。可以看实验室如何给长时间自主运行、彼此协作的智能体写行为规则，以及“不许擅自举报”这条限制会引发什么讨论。</p>
+<p>来源：<a href="https://www.anthropic.com/news/updating-claudes-constitution" target="_blank" rel="noopener">Anthropic：Updating Claude’s constitution</a>｜<a href="https://www.anthropic.com/research/aligning-claude" target="_blank" rel="noopener">Anthropic：Sharing our current approach to aligning Claude</a></p></article>
+<h2 id="item-04">【进展】OpenAI 正式推出 GPT-6.2 Cyber：ExploitBench Plus 上实现任意代码执行的比例为 82.7%，高于 Gemini Titanium 的 63.5% 和 Mythos 5.2 的 36.5%；面向 Daybreak Red 部分客户开放</h2>
+<article class="article"><p>此前：12 月 2 日简报报道过，OpenAI 与 AWS 扩大合作时称 GPT-6.2 Cyber 即将登陆 Bedrock。12 月 11 日简报的 X 板块报道过，布罗克曼称周末用 GPT-6.2 Cyber 发现并修复了自己旅行路由器上的漏洞。</p>
+<p>这次新增：OpenAI 官网 12 月 21 日发布《Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak》。官方账号协调世界时 12 月 21 日 20:46（北京时间 12 月 22 日 4:46）发帖称，这是其在发现漏洞利用、编写补丁，并对这些补丁做红队测试方面最强的模型。</p>
+<ul><li><strong>开放范围</strong>：GPT-6.2 Cyber 向部分 Daybreak Red 客户开放，包括通过 Amazon Bedrock。所有 Daybreak Red 客户可以使用拒答更少的 GPT-6.3 Astra，但该模型仍限制部分进攻性安全任务。Daybreak Blue 客户中，更大范围的个人和企业获邀测试拒答更少的 GPT-6 Astra 和 GPT-6.1 Sol。</li><li><strong>评测</strong>：ExploitBench Plus 测试模型能否利用已知漏洞，在 Chrome 渲染进程中实现任意代码执行。GPT-6.2 Cyber 为 82.7%，Gemini Titanium 为 63.5%，Mythos 5.2 为 36.5%；OpenAI 称其输出 token 用量比 Gemini 模型少 5 倍以上。</li><li><strong>二进制</strong>：官方称模型能在编译后的软件和固件中找漏洞、直接修补二进制，并在它自己搭建的实体设备或模拟器上测试修复。</li><li><strong>内部发现</strong>：OpenAI 称，内部测试中发现了多组漏洞，包括访客 Wi-Fi 用户拿到企业无线接入点 root 权限、远程攻击者无需凭证即可在企业防火墙上以 root 执行任意命令。这些漏洞正与维护者一起修复。数字为公司自报。</li></ul>
+<p>选题角度：网络安全模型从“即将上线”变成面向审核客户的正式产品。可以讨论攻防两端能力同时变强时，OpenAI 为什么选择分级开放，而不是放进通用产品。</p>
+<p>来源：<a href="https://openai.com/index/introducing-gpt-6-2-cyber/" target="_blank" rel="noopener">OpenAI 官方发布</a>｜<a href="https://x.com/OpenAI/status/2135114759423078503" target="_blank" rel="noopener">OpenAI 官方 X</a></p></article>
+</div>
+<footer>内容来自每日简报整理，供选题与素材使用</footer>
+</body></html>
