@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Tue, 22 Dec 2026 23:45:28 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Tue, 22 Dec 2026 23:48:44 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] IDC 预计 2027 年人形机器人出货 15.8 万台、同比增长 125.7%；并称商业模式向按任务计费的 RaaS 演进</title><link>https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-21/doc-inkewkkt7723175.shtml</link><guid isPermaLink="true">https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-21/doc-inkewkkt7723175.shtml</guid><category>机器人</category><author>每日简报</author><pubDate>Tue, 22 Dec 2026 00:04:27 +0000</pubDate><description><![CDATA[<p>智通财经 12 月 21 日 13 时 42 分报道，IDC 发文称，2027 年正处于“物理 AI 周期”与“AI 超级大周期”的交汇点。</p>
 <ul><li><strong>出货预测</strong>：2027 年人形机器人（商用加消费）出货预计 15.8 万台，同比增长 125.7%；四足机器人 24.1 万台，同比增长 78.0%；商用服务机器人 25.3 万台，同比增长 24.8%。</li><li><strong>资本</strong>：IDC 称，全球 35% 的 CEO 已将物理 AI 列入前三的新兴技术投资；中国人形机器人及具身智能融资占全球份额超过 40%。</li><li><strong>商业模式</strong>：报道称商业模式向 RaaS（按任务计费）演进，到 2027 年超过 90% 的厂商将建立“硬件+订阅”模式；安全准入趋严，竞争从“能做多少”转向“被允许做多少”。</li><li><strong>成本</strong>：报道还提到，DRAM 价格 2026 年同比上涨 215%，2027 年再涨 55%。这是针对终端成本的判断，不是机器人专用物料清单。</li></ul>
 <p>说明：这是 IDC 的预测，不是已完成的出货统计。12 月 4 日简报报道过 Counterpoint 的口径：2026 年三季度全球人形机器人出货超过 1.6 万台。两家机构的统计范围和年份不同，不宜直接对比。</p>
