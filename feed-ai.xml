@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · AI</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Tue, 22 Dec 2026 23:49:30 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Wed, 23 Dec 2026 23:40:34 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[AI] 腾讯混元发布世界模型 Hy World 3：用文字或图片生成可探索、可编辑的 3D 世界，物体可以单独移动</title><link>https://x.com/TencentHunyuan/status/2135300770920833390</link><guid isPermaLink="true">https://x.com/TencentHunyuan/status/2135300770920833390</guid><category>AI</category><author>每日简报</author><pubDate>Wed, 23 Dec 2026 00:07:55 +0000</pubDate><description><![CDATA[<p>腾讯混元官方账号协调世界时 12 月 22 日 9:05（北京时间 17:05）发帖介绍 Hy World 3。凤凰网科技 12 月 22 日报道，用户输入一段文字或一张图片，即可生成可自由探索、编辑的 3D 世界。</p>
 <ul><li><strong>生成</strong>：官方称先生成一张 8K 全景图，再合成新视角。一次前向计算生成初始的 3D 高斯场景，再对照修复后的全景图优化，减少模糊和重影。</li><li><strong>编辑</strong>：编辑时把物体和背景分开。Hy3D 为这些物体生成带纹理的网格，再由编程智能体根据多个视角调整摆放。官方举例，在 Blender 里可以移动一把椅子，而不必重建整个房间。</li></ul>
 <p>选题角度：世界模型从“生成一段画面”走向“生成可下载、可拆开编辑的 3D 场景”。可以和游戏、影视前期、机器人仿真里的场景制作需求放在一起看，但不要写成已经大规模商用。</p>

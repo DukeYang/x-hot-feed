@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Tue, 22 Dec 2026 23:49:30 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Wed, 23 Dec 2026 23:40:34 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] 英国 Humanoid 公布轮式 Alpha 一年数据：累计超过 22.2 万次真实任务运行，其中“完全由 AI 完成”的只在取瓶任务中给出，约 1 万次；首次商业部署改到 2027 年一季度</title><link>https://www.humanoidsdaily.com/news/humanoid-alpha-wheeled-222000-task-runs-new-robot-q1-2027</link><guid isPermaLink="true">https://www.humanoidsdaily.com/news/humanoid-alpha-wheeled-222000-task-runs-new-robot-q1-2027</guid><category>机器人</category><author>每日简报</author><pubDate>Wed, 23 Dec 2026 00:04:22 +0000</pubDate><description><![CDATA[<p>Humanoids Daily 12 月 22 日报道，Humanoid 发布 Alpha Wheeled 一周年视频，公布自 2025 年 9 月发布 HMND 01 Alpha 以来的数据，均为公司口径。</p>
 <ul><li><strong>运行次数</strong>：真实任务运行超过 22.2 万次，其中取瓶超过 10 万次、取金属环超过 9.1 万次、搬运金属料箱超过 3.1 万次。另有 9 个已完成的概念验证、超过 2700 小时精选数据。</li><li><strong>自主比例</strong>：取瓶任务中超过 1 万次“完全由 AI 完成”，约十分之一。公司没有说明其余运行如何完成，也没有给出成功次数。</li><li><strong>时间表</strong>：视频说明称新一代轮式机器人将在 2027 年一季度推出，首次商业部署也在 2027 年一季度开始。报道回顾，今年 5 月 Humanoid 与舍弗勒签约时，部署计划从 2026 年 12 月在德国两个场地开始；公司这次没有提及原定时间。</li></ul>
 <p>选题角度：22.2 万次运行听起来很多，但公开的自主比例只有约十分之一。可以写成一篇：人形机器人公司公布的“运行次数”，有多少是机器人自己完成的。</p>
