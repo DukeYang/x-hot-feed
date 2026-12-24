@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 汽车</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-auto.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Thu, 24 Dec 2026 23:44:00 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-auto.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Thu, 24 Dec 2026 23:49:05 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[汽车] 蔚来通知部分老车主：2G 网络关闭后，2020 年 9 月 19 日及以前生产的部分车辆，紧急呼叫可能无法接通语音</title><link>https://eletric-vehicles.com/nio/nio-says-some-older-cars-lose-sos-voice-calls-as-china-shuts-2g-networks/</link><guid isPermaLink="true">https://eletric-vehicles.com/nio/nio-says-some-older-cars-lose-sos-voice-calls-as-china-shuts-2g-networks/</guid><category>汽车</category><author>每日简报</author><pubDate>Fri, 25 Dec 2026 00:05:45 +0000</pubDate><description><![CDATA[<p>EV 12 月 24 日报道，蔚来当天通过 App 通知部分中国车主，在 2G 移动网络已关闭的地区，部分老车的紧急呼叫功能无法再接通语音。通知覆盖 2020 年 9 月 19 日及以前生产、运行 Aspen 或 Alder 软件的车辆，后来加装 5G 模块的车辆除外。求救信号仍会传到蔚来，无论是车辆自动触发还是车内人员触发；失效的是下一步，工作人员无法与车内人员直接通话。Aspen 车辆可通过已推送的 3.8.1 版本免费修复；Alder 车辆需等待仍在开发、计划 2027 年第三季度推出的软件。在完成更新前，蔚来会先拨打主用车人电话，再联系预留的紧急联系人。通知称其他车联网功能走 4G，可正常使用。<br>
 选题角度：通信网络退网，会让老款智能汽车的救援语音先失效。可以梳理 2G/3G 关停对存量车联网的影响，以及车企该由谁承担升级成本。<br>
 来源：<a href="https://eletric-vehicles.com/nio/nio-says-some-older-cars-lose-sos-voice-calls-as-china-shuts-2g-networks/" target="_blank" rel="noopener">EV（eletric-vehicles.com）</a></p>]]></description></item>
