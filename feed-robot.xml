@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Fri, 25 Dec 2026 23:41:32 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Fri, 25 Dec 2026 23:44:07 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] 莫刻机器人完成数亿元天使+轮融资：德联资本、国开金融、中关村科学城基金等参投；公司聚焦具身基座模型，称训练建立在千卡级国产算力集群上</title><link>https://m.jrj.com.cn/madapter/finance/2026/12/25173959655280.shtml</link><guid isPermaLink="true">https://m.jrj.com.cn/madapter/finance/2026/12/25173959655280.shtml</guid><category>机器人</category><author>每日简报</author><pubDate>Sat, 26 Dec 2026 00:06:26 +0000</pubDate><description><![CDATA[<p>金融界 12 月 25 日 17 时 39 分报道，北京莫刻机器人科技有限公司当天宣布完成数亿元天使+轮融资，投资方包括德联资本、国开金融、中关村科学城基金、前海母基金、彬复资本、阿尔法公社及 Monolith 砺思资本。报道称，加上天使轮和中间轮次，公司不到一年连续完成三轮融资，累计金额达数亿元。具体单轮金额和估值未披露。</p>
 <ul><li><strong>路线</strong>：报道称，莫刻聚焦具身基座模型，路线接近“先造脑、再适配身体”：用真实机器人交互数据训练能预测环境变化、指导行动的通用模型，再压缩后部署到不同形态的端侧机器人。</li><li><strong>算力</strong>：报道称，公司所有训练建立在千卡级别的国产卡集群上，目前可以在 24 小时内完成一个模型的发版、真机与仿真联合评测以及完整测试报告。这是报道转述的公司说法。</li></ul>
 <p>选题角度：成立不到一年的具身模型公司连续融资，卖点之一是国产千卡上的训练节奏。可以写成一篇：莫刻机器人押注具身基座模型，资本买的是模型，还是国产算力上的工程能力。</p>
