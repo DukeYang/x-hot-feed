@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 每日简报 · 2026-12-26</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="bar">
+<h1>AI 每日简报 · 2026-12-26</h1>
+<div class="navlinks">
+<a href="../../index.html">首页</a>
+
+</div>
+</div></header>
+<div class="article-wrap"><p class="lead">AI · 2026-12-26</p>
+<h2 id="item-07">智源发布并开源 BrainToken：把人、猕猴和小鼠的 8 类神经与行为记录映射到同一套离散词表</h2>
+<article class="article"><p>证券时报 12 月 25 日报道，北京智源人工智能研究院当天发布并全面开源跨物种、多模态神经科学数据统一编码器 BrainToken。报道称，它是“悟界·Brainμ”脑科学基础模型的重要基石。</p>
+<ul><li><strong>覆盖范围</strong>：首次将人类、猕猴与小鼠的 8 类神经活动与行为生理记录，映射到同一套离散“词表”。构建数据约 1000 个数据集、8.6 万名研究个体、630 万个神经元、累计 89.9 万小时记录。</li><li><strong>压缩与复现</strong>：在 201 组测试样本中，2.16GB 原始记录被压缩为 19.16MB 词元，压缩比约 115 比 1。研究团队称，把两项 2025 年神经科学研究的原始记录换成重建信号后，三项代表性分析仍复现了原研究的核心发现；在 60 项评测中，基于 BrainToken 的模型有 42 项领先 16 个专用参考模型。这些是发布方给出的结果。</li><li><strong>开放</strong>：智源同步上线数据平台 BrainRosetta，并推出 Brainμ-MCP，让 Claude Code、Codex 等编程智能体可以调用编码与训练工具。</li></ul>
+<p>选题角度：脑数据长期是一种设备、一套模型。把不同物种和记录方式放进同一套词表，值得看它能不能真的降低跨实验室复用数据的成本，而不只是多一个开源编码器。</p>
+<p>来源：<a href="https://finance.ifeng.com/c/8z93QK92SxA" target="_blank" rel="noopener">证券时报（凤凰网转载）</a></p></article>
+<h2 id="item-05">DeepSeek Search API 支持图片搜索：可用文字搜图，也可用图片找相似图，计费与文本搜索相同</h2>
+<article class="article"><p>DeepSeek API 官方更新日志在 12 月 25 日写明，Search API 现已支持图片搜索，由 DeepSeek 自研搜索引擎提供。IT之家同日报道了这项更新。</p>
+<ul><li><strong>怎么搜</strong>：可以用文字搜索图片，也可以用一张图片查找相似图片。调用时可以附带文字描述，也可以只针对图片中的指定区域搜索。</li><li><strong>返回与价格</strong>：结果同时包含图片和文字。图片搜索的计费标准与文本搜索一致。</li><li><strong>背景</strong>：IT之家提到，DeepSeek 曾于 10 月 17 日宣布 Search 与 Fetch API 上线；11 月 13 日开放的应用接口里，联网搜索已可按需求发起网页或图片搜索。这次是把图片搜索写进 Search API 的正式说明。</li></ul>
+<p>选题角度：搜索接口从网页扩展到图片，智能体做检索增强时可以同时拿图和文字。适合给开发者讲清楚：这不是新模型，而是同一套搜索接口多了一种结果类型。</p>
+<p>来源：<a href="https://api-docs.deepseek.com/updates" target="_blank" rel="noopener">DeepSeek API 更新日志</a>｜<a href="http://finance.sina.com.cn/tech/digi/2026-12-25/doc-inkfkfyu7012690.shtml" target="_blank" rel="noopener">IT之家（新浪转载）</a></p></article>
+<h2 id="item-02">蚂蚁 inclusionAI 开放 Ling-3.3-flash 权重：总参数 560B、每 token 激活 25B，上下文 100 万 token，采用 MIT 许可</h2>
+<article class="article"><p>字节笔记本 12 月 26 日报道，蚂蚁 inclusionAI 12 月 24 日把 Ling-3.3-flash 权重放上 Hugging Face，12 月 25 日补齐模型卡。此前各期 AI 简报没有报道这次开放。</p>
+<ul><li><strong>规格</strong>：模型卡写明，这是原生多模态混合专家模型，总参数 560B，每个 token 激活 25B，支持文字、图片和视频输入，上下文 100 万 token。参数规模与上一代 Ling-3.2-flash 相同。</li><li><strong>官方分数</strong>：inclusionAI 自称，Artificial Analysis Intelligence Index v5.1.1 从 30 分升至 41 分；Terminal-Bench-Science 0.1 从 19.1% 升至 39.0%；AA-Omniscience 幻觉率从 34.7% 降至 20.8%。这些是厂商自报。模型卡还写明，SkillsBench 的 87 个任务里改了 32 个，Toolathlon 的 108 个任务里改了 28 个，改过的题不能和原版榜单直接比。</li><li><strong>部署</strong>：字节笔记本称，权重只有 FP8 一份，约 566.7 GB；官方 SGLang 方案要用 8 张 141GB 级显卡，或 4 张 GB300。报道称模型卡没有给出托管 API 价格。许可为 MIT。</li></ul>
+<p>选题角度：同样的参数规模，官方把智能指数提高了 11 分，并且用 MIT 许可放出权重。适合拆开看“分数上涨”和“评测口径改过”之间差多少，以及 560B 级开源模型实际要几张卡才能跑起来。</p>
+<p>来源：<a href="https://huggingface.co/inclusionAI/Ling-3.3-flash" target="_blank" rel="noopener">Hugging Face 模型卡</a>｜<a href="https://www.bytenote.net/article/ling-33-flash-560b-25b-active-1m-context-mit" target="_blank" rel="noopener">字节笔记本</a></p></article>
+<h2 id="item-04">《金融时报》：亚马逊正与 OpenAI、Meta 讨论让其购物智能体接入，但对 Meta 的数据共享和佣金更谨慎</h2>
+<article class="article"><p>英国《金融时报》12 月 25 日报道，亚马逊在抵制一年多之后，正与 OpenAI 和 Meta 讨论让对方的 AI 智能体接入其电商平台，但谈判进展缓慢。此前 12 月 21 日，亚马逊已与初创公司 Instinct 达成一项受限合作。</p>
+<ul><li><strong>Instinct 的模板</strong>：用户提出购物需求后，商品推荐由亚马逊购物助手提供。Instinct 的智能体不能代用户在亚马逊下单，用户需要回到亚马逊应用或网站结账。推荐结果里可能出现赞助商品。</li><li><strong>对 Meta 的顾虑</strong>：知情人士称，亚马逊管理层对与 Meta 合作较为谨慎，担心数据共享，以及 Meta 未来可能对经智能体完成的交易收取佣金。报道称，任何与 Muse 的交易都需要双方首席执行官同意，相关讨论 11 月才重新开始。</li><li><strong>此前冲突</strong>：Meta 9 月在美国推出 Muse 后，亚马逊随后屏蔽了它。亚马逊当时的理由包括：Meta 事先没有告知 Muse 会访问网站，智能体浏览时没有表明身份，并且似乎会获取并保存顾客凭证。Meta 否认凭证相关说法。</li></ul>
+<p>选题角度：购物智能体争的不是能不能推荐商品，而是谁掌握结账、广告和佣金。可以对比 Instinct 这种“推荐可以进来、下单仍回亚马逊”的安排，和 Meta 想要的更深接入。</p>
+<p>来源：<a href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191" target="_blank" rel="noopener">《金融时报》</a>｜<a href="https://aiweekly.co/alerts/amazon-weighs-openai-meta-agent-tie-ins-wary-of-meta-terms" target="_blank" rel="noopener">AI Weekly 转述</a></p></article>
+<h2 id="item-01">【进展】中国外交部、商务部：若美芯片出口管制法案落地实施，中方必将坚决反制</h2>
+<article class="article"><p>此前：12 月 25 日简报报道，特朗普美国东部时间 12 月 24 日表示将签署国会全票通过的对华先进芯片出口管制法案，尽管他仍认为这部法案可能带来麻烦；联合早报称，特朗普表态后，中国驻美大使馆警告，若美方不停止推进相关立法，中方将采取坚决反制措施。白宫当时尚未说明具体签署时间。</p>
+<p>这次新增：反制表态从驻美大使馆，上升到外交部和商务部。</p>
+<ul><li><strong>外交部</strong>：12 月 25 日例行记者会上，发言人郭嘉昆说，有关法案“严重背离两国元首重要共识和双方经贸磋商安排，严重损害两国关系”。他说，一旦落地实施，将严重破坏国际经贸秩序，严重冲击全球半导体产供链稳定，严重影响国际人工智能合作向上向善发展。他再次敦促美方停止将经贸和科技问题政治化、武器化，不得推动法案落地生效、落地实施，“否则中方必将坚决反制”。</li><li><strong>商务部</strong>：财联社 12 月 25 日 19:52 报道，商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问，重申坚决反对，并称“中方必将坚决反制，坚定维护国家主权、安全、发展利益”。商务部还警告，美相关立法如若实施，“必将引发国际产供链的巨大震荡和混乱，美方对此应承担全部责任”。</li><li><strong>签署状态</strong>：联合早报 12 月 26 日报道仍写，白宫尚未说明具体签署时间。截至本期整理时，没有看到法案已经签署生效的报道。</li></ul>
+<p>选题角度：昨天的问题是总统签不签，今天变成中方把反制条件放在“落地实施”这一步。可以对照大使馆、外交部和商务部三层表态，看措辞从警告变成了要求对方承担产供链责任。</p>
+<p>来源：<a href="https://www.thepaper.cn/newsDetail_forward_34785429" target="_blank" rel="noopener">澎湃新闻：外交部</a>｜<a href="https://www.cls.cn/detail/2573242" target="_blank" rel="noopener">财联社：商务部</a>｜<a href="https://www.zaobao.com.sg/news/china/story20261226-10205835" target="_blank" rel="noopener">联合早报</a></p></article>
+<h2 id="item-09">美国开源 AI 支持者尝试在华盛顿组建联盟，主要反对要求登记模型下载者身份的 TRACE Act</h2>
+<article class="article"><p>Semafor 当地时间 12 月 23 日报道，一批支持开源 AI 的研究人员、企业和非营利组织正尝试在华盛顿组建联盟。The Next Web 12 月 25 日对此作了梳理。参与者包括 Hugging Face 首席执行官克莱芒·德朗格、Mozilla、DeFi Education Fund 和 Open Intelligence Foundation 等。</p>
+<ul><li><strong>诉求</strong>：向新一届国会议员介绍开源 AI，阻止他们认为不合理的监管提案，并制衡 OpenAI、Anthropic 等资金更充足的前沿公司。</li><li><strong>反对对象</strong>：TRACE Act 由民主党众议员乔什·戈特海默和共和党众议员约翰·穆勒纳尔 12 月 9 日在众议院提出，要求 Hugging Face、GitHub 等平台核实上传或下载特定 AI 模型、智能体和黑客工具的用户身份，范围包括来自中国等被美国认定为对手国家的工具。</li><li><strong>进展</strong>：联盟仍在组建。The Next Web 称，德朗格表示，Hugging Face 政策负责人艾琳·苏莱曼正协助筹备 2 月 2 日在华盛顿举行的开源 AI 活动日。报道还称，从目前情况看，开源阵营在白宫获得的支持多于在国会。</li></ul>
+<p>选题角度：开源模型的争论，正在从许可证变成“下载之前要不要实名”。可以对照 TRACE Act 想防的滥用，和反对者所说的“读一篇外国论文也要先登记”。</p>
+<p>来源：<a href="https://thenextweb.com/news/open-source-ai-coalition-congress-trace-act-hugging-face" target="_blank" rel="noopener">The Next Web</a></p></article>
+<h2 id="item-08">IDC：2026 年上半年中国 AI 云市场规模 609.7 亿元，同比增长 123%；阿里巴巴与火山引擎合计占 52.8%</h2>
+<article class="article"><p>华尔街见闻 12 月 25 日报道，IDC 发布《中国 AI 云市场半年度追踪，2026H1》。2026 年上半年中国 AI 云市场规模达到 609.7 亿元人民币，同比增长 123.0%。</p>
+<ul><li><strong>需求</strong>：IDC 称，AI IaaS 仍是规模基本盘，模型即服务成为最重要的增量来源。2026 年上半年，中国 AI 云市场 Token 调用量同比增长超过 4 倍。近 50% 的企业已在生产环境中运行智能体。</li><li><strong>格局</strong>：阿里巴巴与火山引擎合计占据 52.8% 的市场份额。</li><li><strong>预测</strong>：IDC 预计，2026 年中国 AI 云市场规模将达到 1561.8 亿元，到 2030 年达到 9498.6 亿元，2026 年至 2030 年复合增长率为 57.0%。</li></ul>
+<p>选题角度：半年规模同比翻倍，调用量涨得更快。可以看智能体从试点进入生产之后，云厂商的竞争为什么从卖算力转向模型服务、推理效率和安全。</p>
+<p>来源：<a href="https://wallstreetcn.com/articles/3788912" target="_blank" rel="noopener">华尔街见闻</a>｜<a href="https://www.idc.com/resource-center/blog/2030%E5%B9%B4%E4%B8%AD%E5%9B%BDai%E4%BA%91%E5%B8%82%E5%9C%BA%E5%B0%86%E8%BF%88%E5%90%91%E4%B8%87%E4%BA%BF%E8%A7%84%E6%A8%A1%EF%BC%9A2026h1%E8%A7%84%E6%A8%A1609-7%E4%BA%BF%E5%85%83%E3%80%81%E5%90%8C%E6%AF%94/" target="_blank" rel="noopener">IDC</a></p></article>
+<h2 id="item-03">韩国关税厅：疑似借助 AI 的攻击侵入旅客入境申报网站，约 86 万人个人信息可能泄露</h2>
+<article class="article"><p>路透社 12 月 25 日报道，韩国关税厅当天表示，一起疑似借助 AI 的网络攻击侵入了面向旅客的在线申报系统，估计约 86 万人的个人信息可能已经暴露。关税厅说，周二发现网站遭到异常访问，并立即采取包括阻断在内的措施。</p>
+<ul><li><strong>可能泄露的内容</strong>：姓名、出生日期、护照号码前三位、申报信息、同行家属人数和机组人员身份。韩联社称，这些资料大约跨越五年。</li><li><strong>调查状态</strong>：关税厅说仍在调查泄露规模和经过。截至报道时，没有人被指认为攻击者，关税厅也没有说明为何认为攻击使用了 AI。</li><li><strong>后续</strong>：韩联社称，关税厅当天已通过 KakaoTalk 通知可能受影响的人。韩国国家安保室表示，正与国家情报院等机构加强年末年初的网络安全准备。</li></ul>
+<p>选题角度：官方用了“疑似 AI”这个说法，却没有给出依据。可以讨论公共系统被攻破时，“AI 攻击”是已经核实的手法，还是对新型攻击的一种归因，以及旅客申报数据一旦泄露会带来什么后续风险。</p>
+<p>来源：<a href="https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea" target="_blank" rel="noopener">半岛电视台转述路透社</a>｜<a href="https://en.yna.co.kr/view/AEN20261225002551320" target="_blank" rel="noopener">韩联社</a></p></article>
+<h2 id="item-06">阿里发布音乐模型快乐虾米 HappyShrimp 2.0：支持局部改歌词和旋律，单次生成最长 10 分钟</h2>
+<article class="article"><p>IT之家 12 月 25 日报道，阿里巴巴旗下音乐生成大模型 HappyShrimp（中文名：快乐虾米）当天发布 2.0。官方称，这次升级带来人声精准模仿、全能参考、精细化编辑和 10 分钟长曲生成四项能力。</p>
+<ul><li><strong>人声与对唱</strong>：官方称，人声模仿不只还原音色，还试图捕捉唱法、咬字和地域口音，并支持双音色对唱，可用自然语言指定谁唱主歌、谁接副歌。</li><li><strong>参考与编辑</strong>：全能参考最多可上传三段参考音频，并分别指定要保留的旋律、人声、曲风、节奏或配器。精细编辑允许用户说明改哪一句、哪几秒、什么不要动，修改后保留原有音色、编曲和结构。</li><li><strong>时长与入口</strong>：单次生成时长上限提升至 10 分钟。即日起在国内上线网页端和安卓应用，并开放音乐生成 API。</li></ul>
+<p>选题角度：AI 写歌过去更像一次生成、不满意就重来。2.0 把卖点放在局部修改和更长的成曲上，适合对照音乐生成从“抽卡”走向“可编辑制作”的变化。</p>
+<p>来源：<a href="https://www.ithome.com/1/047/576.htm" target="_blank" rel="noopener">IT之家</a></p></article>
+</div>
+<footer>内容来自每日简报整理，供选题与素材使用</footer>
+</body></html>
