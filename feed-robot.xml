@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 机器人</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sat, 26 Dec 2026 23:47:47 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-robot.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sat, 26 Dec 2026 23:48:10 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[机器人] 【进展】英国 Humanoid 的轮式机器人将于 2027 年 1 月进入舍弗勒德国两座工厂测试：目标是每天可靠运行 16 小时，持续 3 到 6 个月；测试尚未开始</title><link>https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html</link><guid isPermaLink="true">https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html</guid><category>机器人</category><author>每日简报</author><pubDate>Sun, 27 Dec 2026 00:01:32 +0000</pubDate><description><![CDATA[<p>此前：12 月 23 日报道过，Humanoid 公布轮式 Alpha 一年数据，累计超过 22.2 万次真实任务运行；视频说明称首次商业部署改到 2027 年一季度。报道回顾，今年 5 月 Humanoid 与舍弗勒签约时，部署计划从 2026 年 12 月在德国两个场地开始，公司当时没有提及原定时间。</p>
 <p>这次新增：The Robotics Media 12 月 23 日刊发、12 月 26 日更新的报道称，路透 12 月 23 日报道 Humanoid 将于 2027 年 1 月在德国两座舍弗勒工厂开始部署。TechSpot 12 月 25 日援引路透报道，写明这两座工厂将测试机器人能否每天可靠运行 16 小时，周期为 3 到 6 个月。</p>
 <ul><li><strong>地点与机型</strong>：两座工厂为 Herzogenaurach 和 Schweinfurt。测试对象是轮式工业型号，报道写作 HMND 01 Alpha。公司首席产品官 Sotirios Stasinopoulos 对路透表示，多数客户并不真正需要腿。</li><li><strong>分工</strong>：报道称，英伟达芯片用于其 AI，舍弗勒供应执行器，博世负责代工。舍弗勒的计划是到 2032 年在自身业务中部署 1000 到 2000 台机器人。</li><li><strong>边界</strong>：这是即将开始的工厂测试，不是已经完成的 16 小时班次。报道没有给出这次将投入的台数、具体工位节拍或成功率。</li></ul>
