@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · 汽车</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-auto.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sat, 26 Dec 2026 23:40:49 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-auto.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sat, 26 Dec 2026 23:47:47 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[汽车] 【进展】日本被报道自 12 月 27 日起，不再要求无驾驶座自动驾驶车辆配备方向盘和踏板；交通省文件对生效日期的写法不一致，特斯拉称日本上市时间未定</title><link>https://evxl.co/2026/12/26/japan-drops-steering-wheel-rule-driverless-cars-tesla-cybercab/</link><guid isPermaLink="true">https://evxl.co/2026/12/26/japan-drops-steering-wheel-rule-driverless-cars-tesla-cybercab/</guid><category>汽车</category><author>每日简报</author><pubDate>Sun, 27 Dec 2026 00:06:40 +0000</pubDate><description><![CDATA[<p>此前：11 月 5 日报道过，日本国土交通省计划修订安全标准，对 L4 和 L5 自动驾驶汽车实行统一认证，方向盘、制动踏板、后视镜等可以不再强制配备。<br>
 新增：EVXL 12 月 26 日报道，交通省周五公布的附件显示，没有驾驶座、人工只能以约 6 公里/小时或更低速度驾驶的自动驾驶车辆，自 12 月 27 日星期日起，不再强制配备方向盘、加速和制动踏板、车道偏离提醒以及后视镜。这项豁免针对的是这类车辆，文件没有点名车企，也没有说明特斯拉 Cybercab 是否符合。EVXL 同时指出，交通省发布页把这项豁免对应到 2027 年 1 月 30 日，而更详细的附件把该日期用于另一项安全标准，两份文件对生效日期的写法不一致。特斯拉此前向日本政府改革小组提交的书面答复称，日本上市时间未定，并表示在 FSD（监督版）获批之前，Cybercab 这类 L4 车辆还需要额外许可。<br>
 选题角度：法规松绑不等于车就能上路。日本这边还卡在辅助驾驶审批和公众接受度上，可以分开写规则允许什么，以及特斯拉什么时候来。<br>

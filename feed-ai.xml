@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · AI</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sat, 26 Dec 2026 23:40:49 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Sat, 26 Dec 2026 23:47:47 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[AI] 阿里发布音乐模型快乐虾米 HappyShrimp 2.0：支持局部改歌词和旋律，单次生成最长 10 分钟</title><link>https://www.ithome.com/1/047/576.htm</link><guid isPermaLink="true">https://www.ithome.com/1/047/576.htm</guid><category>AI</category><author>每日简报</author><pubDate>Sat, 26 Dec 2026 00:07:23 +0000</pubDate><description><![CDATA[<p>IT之家 12 月 25 日报道，阿里巴巴旗下音乐生成大模型 HappyShrimp（中文名：快乐虾米）当天发布 2.0。官方称，这次升级带来人声精准模仿、全能参考、精细化编辑和 10 分钟长曲生成四项能力。</p>
 <ul><li><strong>人声与对唱</strong>：官方称，人声模仿不只还原音色，还试图捕捉唱法、咬字和地域口音，并支持双音色对唱，可用自然语言指定谁唱主歌、谁接副歌。</li><li><strong>参考与编辑</strong>：全能参考最多可上传三段参考音频，并分别指定要保留的旋律、人声、曲风、节奏或配器。精细编辑允许用户说明改哪一句、哪几秒、什么不要动，修改后保留原有音色、编曲和结构。</li><li><strong>时长与入口</strong>：单次生成时长上限提升至 10 分钟。即日起在国内上线网页端和安卓应用，并开放音乐生成 API。</li></ul>
 <p>选题角度：AI 写歌过去更像一次生成、不满意就重来。2.0 把卖点放在局部修改和更长的成曲上，适合对照音乐生成从“抽卡”走向“可编辑制作”的变化。</p>
