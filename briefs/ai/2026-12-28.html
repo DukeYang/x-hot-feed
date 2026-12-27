@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 每日简报 · 2026-12-28</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="bar">
+<h1>AI 每日简报 · 2026-12-28</h1>
+<div class="navlinks">
+<a href="../../index.html">首页</a>
+
+</div>
+</div></header>
+<div class="article-wrap"><p class="lead">AI · 2026-12-28</p>
+<h2 id="item-06">Mistral 称 11 月初部分 Vibe 沙盒遭未授权访问，源代码、上传文件和其中存放的密钥可能被复制</h2>
+<article class="article"><p>ActuIA 2026 年 12 月 27 日报道，Mistral AI 在一封日期为 12 月 24 日的邮件中告知部分 Vibe 用户，内部调查刚刚确认，身份不明的第三方未经授权访问了数量有限的 Vibe 沙盒。这些沙盒是 2026 年 11 月 3 日和 4 日创建、并在事件发生时处于活动状态的临时云端工作区。彭博社同日援引法新社报道了这一“安全事件”。</p>
+<ul><li><strong>可能涉及的数据</strong>：邮件列出的可能暴露内容包括来自 GitHub 的源代码、上传文件、会话内容和历史，以及当时存放在沙盒里的凭证或密钥。Mistral 称无法确认每个沙盒里具体有哪些数据，也不知道哪些内容被复制。</li><li><strong>范围与处置</strong>：公司称已撤销相关访问并加固基础设施，并排除 11 月 3 日之前或 4 日之后创建的沙盒、以及 11 月 4 日之后与 Vibe 共享的内容受到影响。受影响用户数量和入侵方式仍不清楚。公司建议用户更换可能留在沙盒中的密码和密钥。ActuIA 称，当时 Mistral 没有就此发布公开声明。</li></ul>
+<p>选题角度：编程智能体的沙盒里往往同时有代码、会话和密钥。可以讨论用户把生产密钥放进云端编程环境的风险，以及从事件发生到邮件通知相隔约五十天，对密钥轮换意味着什么。</p>
+<p>来源：<a href="https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/" target="_blank" rel="noopener">ActuIA</a>｜<a href="https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says" target="_blank" rel="noopener">Bloomberg</a></p></article>
+<h2 id="item-07">OpenAI 研究员翁家翌：GPT-6.3 Astra 写出的纯代码分类器，在 ImageNet 上 top-1 准确率 66.0%，高于 AlexNet 的 56.5%</h2>
+<article class="article"><p>翁家翌 2026 年 12 月 24 日发布博文《Beating Neural Nets with Code》。他写道，六个月前他曾表示，以当时所知，无法想象智能体在不用神经网络的情况下写出解决 ImageNet 的纯 Python 代码；六个月后，6.3 Astra 写出来了。中文媒体在 12 月 27 日前后报道了这篇博文。此前各期 AI 简报没有报道。</p>
+<ul><li><strong>结果</strong>：博文称，该分类器在 ImageNet 上取得 66.0% 的 top-1 准确率，高于 AlexNet 的 56.5%，距 ResNet-18 的 69.8% 不到四个百分点。从训练到推理，它都没有使用神经网络或梯度下降。这些是作者自己报告的实验结果。</li><li><strong>做法</strong>：他把这种由反馈直接改代码、而不是改神经网络权重的做法称为 Heuristic Learning。博文称，6.2 Astra 和 6.3 Astra 写出了实验中的全部代码，两者都使用了最高推理设置。</li></ul>
+<p>选题角度：这不是又一个刷榜模型，而是让模型写一套不用神经网络的分类程序。适合讨论“解决问题”和“训练一个网络来解决问题”之间的差别，同时说明它仍低于 ResNet-18，不能写成已经全面超过经典视觉网络。</p>
+<p>来源：<a href="https://trinkle23897.github.io/beating-neural-nets/" target="_blank" rel="noopener">Jiayi Weng 博文</a></p></article>
+<h2 id="item-02">【进展】OpenAI 宣称证明完整 BSD 猜想：补上首项系数，并推广到数域上的阿贝尔簇；独立核验尚未见报道</h2>
+<article class="article"><p>此前：12 月 21 日简报报道，OpenAI 在 GitHub 数学仓库放出手稿和 Lean 形式化证明，声称其未公开的内部模型证明了 BSD 猜想中的“秩猜想”；MIT 数学家安德鲁·萨瑟兰随后独立核验了那一批 Lean 证明。当时 OpenAI 表示，完整 BSD 猜想还预测 L 函数在 s=1 附近展开式首个非零项的系数，新论文没有在一般情形下确定这一系数。</p>
+<p>这次新增：仓库更新记录把新结果记在 2026 年 12 月 25 日。OpenAI 写道，对于数域上的任意阿贝尔簇，其 L 函数在 1 处的首项系数恰好等于 BSD 猜想所预测的数值，零点阶数等于莫德尔-韦伊秩。同批列出 8 篇手稿，包括《The strong Birch and Swinnerton-Dyer conjecture for elliptic curves over ℚ》和《The Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields》。同一天，12 月 19 日那篇有限性论文有一处单句更正，修正命题证明中的生成元计数；OpenAI 称定理陈述不变。</p>
+<ul><li><strong>公开时间</strong>：OpenAI 总裁格雷格·布罗克曼协调世界时 12 月 27 日 8:52（北京时间 16:52）发帖称：“proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development”。这晚于 12 月 27 日早上的 AI 简报。</li><li><strong>尚未核验</strong>：The Decoder 12 月 27 日报道，两批证明都仍需独立审查和核验。伦敦数学教授阿比舍克·萨哈认为，从较弱形式到较强形式只隔了六天，是内部出现类似递归自我改进的清晰迹象；这是他的判断，不是核验结论。克雷数学研究所目前仍将 BSD 猜想列为未解决。OpenAI 自己的说明也提醒，部分未形式化的结果可能有问题。</li></ul>
+<p>选题角度：上次争的是“秩猜想算不算千禧年难题本身”，这次公司把话说到了完整公式，而且范围扩到更一般的阿贝尔簇。适合把“仓库里多了证明”和“数学界是否接受”分开写，避免再次写成已经获奖或已经定论。</p>
+<p>来源：<a href="https://github.com/openai/math/blob/main/history.md" target="_blank" rel="noopener">OpenAI 数学仓库更新记录</a>｜<a href="https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/" target="_blank" rel="noopener">The Decoder</a>｜<a href="https://x.com/gdb/status/2137109245749575957" target="_blank" rel="noopener">布罗克曼帖子</a></p></article>
+<h2 id="item-05">SK 海力士宣布完成 HBM4E 开发并开始量产，率先量产的是 8 层 32GB 产品</h2>
+<article class="article"><p>SK 海力士新闻稿标注 2026 年 12 月 27 日，公司宣布已完成面向 AI 的下一代高带宽内存 HBM4E 的开发，并开始量产。</p>
+<ul><li><strong>先量产哪一款</strong>：此次量产的是 8 层版本，八颗 32Gb DRAM 垂直堆叠，形成 32GB 封装。公司称，客户对 HBM 容量和层数的需求正转向这一规格。SK 海力士曾在 6 月向客户送样 12 层 48GB 的 HBM4E，同时准备了 8 层版本，因此得以提前启动量产。</li><li><strong>官方规格</strong>：公司称，相较上一代 HBM4，HBM4E 单针数据处理速度超过 16Gbps，功耗效率提升超过 20%。产品采用第六代 10 纳米级 1c 工艺的 32Gb DRAM、12 纳米基础裸片，以及 Advanced MR-MUF 封装。</li><li><strong>客户</strong>：AI 基础设施负责人 Justin Kim 表示，提前量产便于向多家全球客户提供可用于认证的量产级产品。公司称 8 层产品在主要大型科技客户的认证中获得认可，但没有公布客户名称。12 层 48GB 产品仍处于送样阶段。这些是厂商自己的说法。</li></ul>
+<p>选题角度：下一代 HBM 没有按更高层数先上量，而是先做客户正在要的 32GB 规格。适合从加速器的显存容量和功耗，看存储厂如何跟着 AI 系统的需求改量产顺序。</p>
+<p>来源：<a href="https://news.skhynix.com/en/mass-production-hbm4e/" target="_blank" rel="noopener">SK hynix Newsroom</a></p></article>
+<h2 id="item-01">【进展】特朗普称不会签署芯片出口管制法案，但允许其继续推进；美联社称法案将于 1 月 1 日成为法律</h2>
+<article class="article"><p>此前：12 月 26 日简报报道，12 月 25 日中国外交部和商务部先后表示，如果美国推动芯片出口管制法案落地实施，中方必将坚决反制；当时仍未看到法案已经签署的报道。12 月 25 日简报报道，特朗普美国东部时间 12 月 24 日表示将签署这部国会全票通过的法案，尽管他仍认为法案可能带来麻烦。</p>
+<p>这次新增：特朗普从“将会签署”改口为“不会签署”，同时表示不阻止法案推进。</p>
+<ul><li><strong>公开表态</strong>：CBS 报道，特朗普周日在 Truth Social 写道，这部法案“没有必要，并且严重损害我们与中国的关系”，并称他会“允许这部误导性立法继续推进”。他还写道，法案会因中国的报复措施伤害美国农民，并称中国原本准备大幅增加农产品采购，“现在这一切都没了”。</li><li><strong>生效方式</strong>：美联社报道，这些包含更严格先进芯片出口要求的新管制，将在 1 月 1 日成为法律。CBS 说明，法案送交总统后，若总统在规定期限内既不签署也不否决，且国会仍在会期，法案会自动成为法律；这部法案在两院都以足以推翻否决的多数通过。CBS 还称，若特朗普选择阻止，国会可在 1 月 3 日、新一届国会召开前表决推翻否决。截至本期整理，没有看到他已经行使否决权的报道。</li><li><strong>对华与台湾说法</strong>：CBS 报道，节日周末有人以特朗普名义向多名共和党议员发短信，内容包括“为什么我们要挑起一场可能最终演变成第三次世界大战的对华冲突？”Axios 最先报道了这条短信。特朗普周日的帖子还称，法案会使中国攻击台湾“不可避免”。</li><li><strong>中方</strong>：截至本期整理，没有看到中国外交部或商务部针对这次“不签署”表态作出新回应的报道。此前的反制警告，针对的是法案落地实施。</li></ul>
+<p>选题角度：总统不签字，不等于法案停住。可以讲清楚“拒绝签署”和“否决”的差别，以及 1 月 1 日自动生效之后，中方此前把反制条件放在“落地实施”上，会如何接住这一步。</p>
+<p>来源：<a href="https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d" target="_blank" rel="noopener">美联社</a>｜<a href="https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/" target="_blank" rel="noopener">CBS News</a>｜<a href="https://www.forbes.com/sites/saradorn/2026/12/27/trump-walks-back-support-for-ai-chip-control-bill-says-he-will-not-sign-it/" target="_blank" rel="noopener">福布斯</a></p></article>
+<h2 id="item-04">财新：50 多家第三方支付机构相关的银企直连结算账户遭借助 AI 工具的攻击，个别企业被盗划数百万元；12 月 27 日多家支付机构证实近日受到攻击</h2>
+<article class="article"><p>财新网 2026 年 12 月 26 日 18:56 报道，多位支付行业人士反映，50 多家第三方支付机构的银企直连业务端口的结算账户，遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元。最近一波攻击发生在 12 月 24 日夜间。财新称，这是自 2026 年 9 月末以来，黑客借助 AI 密集攻击全球金融系统这一波事件中的首个中国大陆案例。此前各期 AI 简报没有报道此事。</p>
+<ul><li><strong>手法</strong>：支付行业人士称，银企业务的网银接口多数使用金蝶、用友等 ERP 系统。攻击者通过系统漏洞进入企业侧 ERP、OA 系统后，修改系统代码，并向银行下发划款指令。两位支付行业人士证实，有一家企业出现资金损失，其银企直连接口由上海某家第三方支付机构的代理商、即第四方机构提供服务；其中一位人士称，被盗划金额达到“大几百万元”。</li><li><strong>后续确认</strong>：澎湃新闻 12 月 27 日 21:32 转述每日经济新闻报道，12 月 27 日多家支付机构证实近日确实受到攻击。报道还提到，有企业内部人士在社交网站上表示已被通知关闭银企直联。</li><li><strong>为何打这里</strong>：奇安信金融安全专家李吉慧对每日经济新闻表示，银企直联是“系统对系统”的信任传递。攻击者一旦进入企业 ERP/OA，可能在数字签名之前篡改收款人、金额或审批状态，使系统用合法证书发出形式合规、业务意图为假的指令。部分企业采用无人值守自动签名，恶意指令可能绕过需要人工确认的复核。</li></ul>
+<p>选题角度：银行收到的划款指令，可能来自已经被改过的企业系统。适合讲清楚银企直联、持牌支付机构和第四方代理商各自处在哪一段，以及“借助 AI”目前主要来自行业人士的说法，公开报道没有给出攻击工具的技术细节。</p>
+<p>来源：<a href="https://finance.caixin.com/m/2026-12-26/102519369.html" target="_blank" rel="noopener">财新网</a>｜<a href="https://www.thepaper.cn/newsDetail_forward_34798759" target="_blank" rel="noopener">澎湃新闻：每日经济新闻报道</a>｜<a href="https://www.zaobao.com.sg/news/china/story20261227-10210007" target="_blank" rel="noopener">联合早报</a></p></article>
+<h2 id="item-03">谷歌 DeepMind 为 Gemini Carbon、Neon 推出密码分析防护，并将在禁止使用政策中明确禁止削弱广泛使用的密码学</h2>
+<article class="article"><p>Google DeepMind 官网文章标注 2026 年 12 月 27 日。公司称，近期密码分析进展显示，一些广泛使用的密码方案，面对使用 AI 或量子计算机的攻击者，并不像原先认为的那样安全；AI 用于密码分析，正在加快破解广泛使用的密码学的风险。</p>
+<ul><li><strong>政策</strong>：DeepMind 称，在与防御方和美国政府沟通后，将更新《生成式 AI 禁止使用政策》，更明确地禁止用其模型降低广泛使用的密码学的安全性。公司还提到，美国国家安全局、网络安全与基础设施安全局和国家网络总监办公室 12 月 2 日发布公告，敦促加快向后量子加密迁移；谷歌与另外七家 AI 实验室和互联网公司共同承诺支持这一转向。</li><li><strong>防护范围</strong>：公司称，已开始在最新 Gemini 模型上推出防护，目前是 Carbon 和 Neon。目标是阻止用 Gemini 破解广泛使用的密码方案、削弱密码学所依赖的困难性假设，或以影响密码学的方式缩小计算复杂性类之间的差距。</li><li><strong>仍允许的用途</strong>：防御方仍可用 Gemini 把代码迁移到后量子密码、用密码库加固软件，以及做安全审查和防御性安全操作。教学和教科书层面的密码学、密码分析算法学习，以及生成和检查数学证明，仍受支持。公司承认，这类双重用途防护偶尔会造成不必要的拒绝。</li></ul>
+<p>选题角度：前沿模型开始把“会不会帮人拆加密”写成产品红线。可以对照 12 月初的后量子迁移呼吁，看实验室是在限制攻击能力，还是在给防御用途留口子。</p>
+<p>来源：<a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">Google DeepMind</a></p></article>
+</div>
+<footer>内容来自每日简报整理，供选题与素材使用</footer>
+</body></html>
