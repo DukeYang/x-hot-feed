@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · AI</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Mon, 28 Dec 2026 23:43:08 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Mon, 28 Dec 2026 23:44:39 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[AI] 谷歌 DeepMind 为 Gemini Carbon、Neon 推出密码分析防护，并将在禁止使用政策中明确禁止削弱广泛使用的密码学</title><link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link><guid isPermaLink="true">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</guid><category>AI</category><author>每日简报</author><pubDate>Mon, 28 Dec 2026 00:07:38 +0000</pubDate><description><![CDATA[<p>Google DeepMind 官网文章标注 2026 年 12 月 27 日。公司称，近期密码分析进展显示，一些广泛使用的密码方案，面对使用 AI 或量子计算机的攻击者，并不像原先认为的那样安全；AI 用于密码分析，正在加快破解广泛使用的密码学的风险。</p>
 <ul><li><strong>政策</strong>：DeepMind 称，在与防御方和美国政府沟通后，将更新《生成式 AI 禁止使用政策》，更明确地禁止用其模型降低广泛使用的密码学的安全性。公司还提到，美国国家安全局、网络安全与基础设施安全局和国家网络总监办公室 12 月 2 日发布公告，敦促加快向后量子加密迁移；谷歌与另外七家 AI 实验室和互联网公司共同承诺支持这一转向。</li><li><strong>防护范围</strong>：公司称，已开始在最新 Gemini 模型上推出防护，目前是 Carbon 和 Neon。目标是阻止用 Gemini 破解广泛使用的密码方案、削弱密码学所依赖的困难性假设，或以影响密码学的方式缩小计算复杂性类之间的差距。</li><li><strong>仍允许的用途</strong>：防御方仍可用 Gemini 把代码迁移到后量子密码、用密码库加固软件，以及做安全审查和防御性安全操作。教学和教科书层面的密码学、密码分析算法学习，以及生成和检查数学证明，仍受支持。公司承认，这类双重用途防护偶尔会造成不必要的拒绝。</li></ul>
 <p>选题角度：前沿模型开始把“会不会帮人拆加密”写成产品红线。可以对照 12 月初的后量子迁移呼吁，看实验室是在限制攻击能力，还是在给防御用途留口子。</p>
