@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 每日简报 · 2026-12-29</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="bar">
+<h1>AI 每日简报 · 2026-12-29</h1>
+<div class="navlinks">
+<a href="../../index.html">首页</a>
+
+</div>
+</div></header>
+<div class="article-wrap"><p class="lead">AI · 2026-12-29</p>
+<h2 id="item-04">Anthropic 移除 Claude Desktop 中未公开的设备检查模块“Umber Finch”；工程师称这是针对部分账户的反滥用测试，不读取聊天内容</h2>
+<article class="article"><p>一名开发者逆向分析 Claude Desktop 后，发现应用内有一个名为 Umber Finch 的加密模块。BleepingComputer、SiliconANGLE 等 12 月 28 日报道，Anthropic 当天通过更新移除了这一模块。此前各期 AI 简报没有报道此事。</p>
+<ul><li><strong>发现经过</strong>：BleepingComputer 报道，一名中国软件开发者以 Wild Variable 的名义，逆向分析了当时最新的 Windows 版 Claude Desktop 20.3155.1。研究者称，该模块执行了 153 次系统查询，生成包含 136 个字段的报告。</li><li><strong>收集内容</strong>：BleepingComputer 列出的内容包括设备唯一标识、TPM 公钥、硬件和固件信息，IP 地址、监听端口、DNS 和代理设置，键盘和鼠标活动计数、空闲时间和锁屏状态，以及虚拟机、沙盒和云主机迹象等。报道同时写明，研究者发现了键盘和鼠标活动计数，但没有看到记录实际按键或鼠标输入的证据。研究者称，该模块在用户登录后激活，Anthropic 服务器可以远程指定收集哪些数据。</li><li><strong>Anthropic 一侧</strong>：Anthropic 技术人员 Addy Osmani 在 X 上称，这是“在部分 Claude Desktop 账户上的测试，用于帮助我们识别账户农场和违反政策转售 Claude 访问权限的人”，并称它“没有读取你的聊天内容”，测试已经关闭。Osmani 后来表示，自己没有参与这项改动，得知后推动将其关闭。Tom&#x27;s Hardware 称，Anthropic 没有就此发布官方声明。</li><li><strong>移除情况</strong>：BleepingComputer 援引 LiteLoaderCC 项目称，Claude Desktop 20.3155.2 的 Windows 和 macOS 版本已不再包含该模块。Tom&#x27;s Hardware 则称，12 月 28 日发布的补丁实际是一次回退，版本号为 19.39161.8，并称在许多用户机器上相关组件可能仍处于安装状态。两家对版本号的说法不一致。SiliconANGLE 提到，今年早些时候 Claude Code 曾被发现含有检查用户是否位于中国的模块，Anthropic 在事情曝光后移除了该组件。</li></ul>
+<p>选题角度：为了识别转售和账户农场，客户端在用户不知情的情况下检查设备。可以讨论反滥用检测和隐私告知之间的边界，以及“活动计数”和“记录按键内容”的区别，避免把后者写成已证实的事实。</p>
+<p>来源：<a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/" target="_blank" rel="noopener">BleepingComputer</a>｜<a href="https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/" target="_blank" rel="noopener">SiliconANGLE</a>｜<a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse" target="_blank" rel="noopener">Tom&#x27;s Hardware</a></p></article>
+<h2 id="item-01">【进展】《人工智能法（草案）》12 月 28 日提请全国人大常委会初次审议：共 6 章 81 条，拟建立分级分类治理机制，对“关键人工智能”作出特别规定</h2>
+<article class="article"><p>此前：12 月 22 日简报报道，全国人大常委会委员长会议 12 月 21 日决定，常委会会议于 12 月 28 日至 31 日举行，建议审议国务院关于提请审议人工智能法草案的议案；当时只是拟审议安排，草案内容尚未公布。</p>
+<p>这次新增：草案已正式进入初次审议，新华社公布了草案的章节规模和五个方面的主要内容。</p>
+<ul><li><strong>定位</strong>：新华社 12 月 28 日电称，《中华人民共和国人工智能法（草案）》当日提请十四届全国人大常委会第二十六次会议初次审议。报道称，人工智能法是我国人工智能领域的基础性、综合性立法。</li><li><strong>主要内容</strong>：草案共 6 章 81 条，从人工智能发展、治理和国际合作等方面作出规定，并为人工智能在各行业的应用发展预留制度空间。新华社概括为五个方面：一是明确总体要求，坚持统筹发展和安全，国家建立人工智能协调机制，构建覆盖全生命周期的安全风险防治体系；二是促进发展，加强全链条创新能力建设和全要素生态培育；三是加强治理，建立分级分类治理机制以及科学有效、动态适应的监管体系，提出人工智能伦理准则和安全治理的一般规定，对关键人工智能的治理作出特别规定；四是推动国际合作，提出构建各国广泛参与、公正合理的人工智能全球规则体系；五是明确法律责任，针对不履行安全义务、导致安全风险或者严重后果，以及危害人工智能自身安全等行为。</li><li><strong>尚未看到的内容</strong>：截至本期整理，公开报道引用的是新华社对草案主要内容的概括，没有看到草案全文和“关键人工智能”的具体界定。初次审议之后，草案通常还要经过后续审议，条文仍可能调整。</li></ul>
+<p>选题角度：从算法推荐、深度合成、生成式 AI 等分领域规定，到一部综合性法律的初审。可以先按新华社概括的五个方面梳理框架，重点解释“分级分类”和“关键人工智能”这两个概念目前公开了什么、还没公开什么，不要预设具体条款。</p>
+<p>来源：<a href="http://npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html" target="_blank" rel="noopener">中国人大网：新华社报道</a>｜<a href="https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html" target="_blank" rel="noopener">新华网</a>｜<a href="https://www.zaobao.com.sg/news/china/story20261221-10186008" target="_blank" rel="noopener">联合早报转新华社：审议安排</a></p></article>
+<h2 id="item-07">《金融时报》：OpenAI 投资者称，若要在明年以超过 1 万亿美元估值上市，公司必须削减成本并证明用户变现能力；报道称 OpenAI 计划向外部客户销售自研芯片</h2>
+<article class="article"><p>多家媒体 12 月 28 日转述《金融时报》报道。报道称，OpenAI 的投资者认为，公司若希望明年以超过 1 万亿美元的估值上市，就必须削减成本，并证明能把庞大的用户群转化为收入。此前各期 AI 简报报道过 OpenAI 的收入和融资情况，没有报道对外销售自研芯片的计划。</p>
+<ul><li><strong>上市时间</strong>：转述报道称，OpenAI 今年 6 月秘密提交上市申请，目前目标是在 2027 年上半年上市。投资者对 OpenAI 正在进行的融资所寻求的 1.25 万亿美元估值有保留。</li><li><strong>收入与支出</strong>：报道称，OpenAI 年化收入在夏季达到 500 亿美元后，增长已经放缓，并且没有达到自身的四季度目标。转述报道称，OpenAI 上一季度现金消耗为 135 亿美元，并承诺到 2030 年在算力和基础设施上投入约 6000 亿美元。Investor&#x27;s Business Daily 则援引《华尔街日报》此前的报道，称 OpenAI 面临的多年期芯片和算力承诺为 7500 亿美元。两个数字口径不同。</li><li><strong>芯片销售</strong>：转述报道称，OpenAI 计划通过定制模型、广告，以及向外部客户销售与博通合作开发的 Jalapeño 芯片来增加收入。Dealroom 转述称，芯片销售计划尚未得到验证，没有公布外部客户、定价或时间表。报道还称，OpenAI 预计 2027 年广告收入可以覆盖全球免费用户的成本。</li><li><strong>内部口径</strong>：报道称，OpenAI 总裁格雷格·布罗克曼在一份内部便函中告诉员工，公司最重要的业务指标将是收入。</li></ul>
+<p>选题角度：模型公司开始把自研芯片当成收入来源，而不只是降低算力成本的工具。可以讨论上市前的估值压力，以及“卖芯片”目前还只是报道中的计划。</p>
+<p>来源：<a href="https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a" target="_blank" rel="noopener">金融时报</a>｜<a href="https://dealroom.co/news/185140-openai-must-prove-revenue-case-to-justify-1t-ipo-investors-say/" target="_blank" rel="noopener">Dealroom 转述</a>｜<a href="https://cryptobriefing.com/openai-ipo-strategy-2027/" target="_blank" rel="noopener">Crypto Briefing 转述</a>｜<a href="https://www.investors.com/news/technology/openai-ipo-2027-anthropic-stock/" target="_blank" rel="noopener">Investor&#x27;s Business Daily 转述</a></p></article>
+<h2 id="item-10">【进展】The Information：AI 安全研究机构 EleutherAI 预计改用谷歌 Gemini 替代 Claude，称 Anthropic 新的研究限制是“压垮骆驼的最后一根稻草”</h2>
+<article class="article"><p>此前：12 月 20 日简报报道，Anthropic 宣布从下一代 Opus 起屏蔽外部用户用 Claude 做大模型预训练研究，内部研究模型不受限制，引发“借安全限制竞争”的质疑。12 月 21 日简报报道反弹升级，英伟达官方账号表示困惑，开源社区推出排除 Anthropic 的 MITNC 许可证。12 月 27 日简报报道，声湃、蚂蚁 inclusionAI、原点星辉限制 Claude 获取或使用相关资源。</p>
+<p>这次新增：抵制从许可证和访问限制，进一步表现为研究机构准备更换所用模型。</p>
+<ul><li><strong>EleutherAI</strong>：The Next Web 12 月 28 日转述 The Information 报道，EleutherAI 预计用谷歌 Gemini 替代 Claude，并将在下个月测试 Gemini 订阅。报道称，该机构两个月前才为整个组织购买了 Claude。执行主任斯特拉·比德曼（Stella Biderman）称新限制是“the last nail in the coffin”，并担心模型中未被发现的细微错误或不够理想的设计，会在研究者不知情的情况下影响研究的科学价值。</li><li><strong>其他研究者</strong>：报道称，卡内基梅隆大学副教授熊辰炎在限制公布当天取消了团队的 Claude 订阅。首尔大学教授马丁·施泰因埃格（Martin Steinegger）对《印度快报》表示，Claude 对他团队的日常研究已变得不可靠；其团队 9 月申请了 Anthropic 面向获批科学家放宽生物学限制的项目，目前仍在等待。</li><li><strong>Anthropic 说法</strong>：报道援引 Anthropic 称，相关训练调整限制的是 Claude 知道什么，而不是它如何表现，公司没有训练 Claude 去破坏用户的工作。</li></ul>
+<p>选题角度：限制研究用途之后，最先离开的可能是本来最依赖这类工具的研究者。可以对照 Anthropic 所说的安全理由，看研究机构更换模型的成本，以及它们担心的“看不见的错误”。</p>
+<p>来源：<a href="https://thenextweb.com/news/eleutherai-claude-gemini-anthropic-research-limits" target="_blank" rel="noopener">The Next Web 转述 The Information</a></p></article>
+<h2 id="item-08">OpenAI 为 Codex Cloud 加入 iPhone、iPad 应用实时预览：可在 iPhone 上描述并试用应用，无需配置 Xcode；构建、签名和安装原生应用仍需 Mac</h2>
+<article class="article"><p>OpenAI 开发者账号协调世界时 12 月 28 日 18:38（北京时间 12 月 29 日 02:38）发帖称，用户现在可以在 iPhone 上构建和预览 iPhone 应用：在桌面端或移动端，用 Codex Cloud 描述想做的 iOS 应用，在聊天旁边与实时预览交互并继续修改，无需配置 Xcode。9to5Mac 美国太平洋时间 12 月 28 日报道了这一功能。</p>
+<ul><li><strong>怎么用</strong>：9to5Mac 称，Codex Cloud 由 OpenAI 提供运行环境。预览在浏览器中运行，支持 Apple SwiftUI 的一个子集。在聊天中打开预览链接，并不会把应用安装到 iPhone 上。</li><li><strong>Mac 仍有用</strong>：报道援引 OpenAI 支持文档称，构建、签名并安装原生应用，仍需要一台运行 Xcode 的 Mac。</li><li><strong>可用范围</strong>：OpenAI 称，该预览向拥有 Codex Cloud 访问权限的 ChatGPT Plus、Pro 和 Business 用户开放。</li><li><strong>互动</strong>：OpenAI 总裁格雷格·布罗克曼同日发帖称，自己编程近 20 年，但从没真正做过 iOS 应用，当天用手机做出了第一个。</li></ul>
+<p>选题角度：写应用的门槛从“会用开发工具”降到“能描述需求”，但上架和安装仍绕不开苹果的开发流程。适合区分“预览原型”和“发布应用”。</p>
+<p>来源：<a href="https://x.com/OpenAIDevs/status/2137619257206976604" target="_blank" rel="noopener">OpenAI Developers 帖子</a>｜<a href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/" target="_blank" rel="noopener">9to5Mac</a>｜<a href="https://x.com/gdb/status/2137635018843603293" target="_blank" rel="noopener">布罗克曼帖子</a></p></article>
+<h2 id="item-09">国家计算机病毒应急处理中心：境内发现针对 Windows 平台 AI 开发环境的木马，会利用 CPU、GPU 挖矿，并意图窃取 AI 编程助手和浏览器中保存的登录凭据</h2>
+<article class="article"><p>IT之家 12 月 28 日报道，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室，依托国家计算机病毒协同分析平台，近日在我国境内发现一款针对 Windows 平台人工智能开发环境的木马病毒。</p>
+<ul><li><strong>行为</strong>：通报称，该木马伪装成 Windows 系统服务，长期驻留后台，利用本机 CPU 和 GPU 算力挖矿，并意图窃取用户的 AI 编程助手以及浏览器中存储的登录凭据，可能造成个人和单位敏感信息泄露及经济损失。</li><li><strong>特点</strong>：通报称，木马在后台执行 7 款主流挖矿程序，支持用主机算力挖掘 30 余个币种的虚拟货币；窃取对象包括流行的 AI 编程助手、即时通信软件的登录凭据，以及 18 款主流浏览器中保存的登录凭据。它还采用代码保护、延时休眠、反调试、伪造签名证书等手段对抗检测。</li><li><strong>建议</strong>：中心建议各单位网络安全管理员重点排查内网和 AI 开发应用终端，发现感染后隔离主机并更改可能泄露的凭据；同时建议避免在浏览器中保存重要登录凭据，规范管理 AI Agent 工具的凭证与访问权限，从官方渠道获取软件。</li><li><strong>未披露</strong>：公开通报没有给出感染数量，也没有说明木马通过什么途径传播。</li></ul>
+<p>选题角度：AI 编程助手保存的登录凭据，正在成为窃密目标。适合提醒开发者和团队检查本机凭证管理，同时说明通报没有公布感染规模和传播渠道。</p>
+<p>来源：<a href="https://www.ithome.com/1/048/361.htm" target="_blank" rel="noopener">IT之家</a>｜<a href="https://www.cverc.org.cn/head/zhaiyao/news20261228-fhxmmbd.htm" target="_blank" rel="noopener">国家计算机病毒应急处理中心摘要</a></p></article>
+<h2 id="item-02">【进展】外交部回应特朗普“不签署”表态：法案一旦落地实施将带来严重冲击，再次敦促美方不得推动法案落地实施，否则中方必将坚决反制</h2>
+<article class="article"><p>此前：12 月 28 日简报报道，特朗普美国东部时间 12 月 27 日称不会签署《2026年出口管制现代化法案》，但会允许这部他称为“误导性”的立法继续推进；美联社称法案将于 1 月 1 日成为法律。当时没有看到中国外交部或商务部针对这次“不签署”表态作出新回应。12 月 26 日简报报道，12 月 25 日中国外交部和商务部表示，如果美国推动法案落地实施，中方必将坚决反制。</p>
+<p>这次新增：外交部 12 月 28 日在例行记者会上，针对特朗普“不签署”的表态作出回应，并重申反制警告。</p>
+<ul><li><strong>回应内容</strong>：中国青年报客户端报道，外交部发言人毛宁 28 日下午应询表示，“中方已经多次就有关法案阐明了立场”，并称这一法案“严重背离两国元首达成的重要共识和中美的经贸磋商安排，严重损害两国关系”。</li><li><strong>落地实施</strong>：毛宁说：“法案一旦落地实施，将对国际经贸秩序、全球半导体产供链的稳定和国际人工智能合作带来严重的冲击和影响，损人害己，不得人心。”她再次敦促美方停止将经贸和科技问题政治化、武器化，“不得推动法案落地实施，否则中方必将坚决反制”。</li><li><strong>台湾问题</strong>：驻美国大使馆发布的记者会实录显示，法新社记者追问特朗普关于出口管制措施可能导致台海军事冲突的说法。毛宁表示，台湾问题是中国内政，美方应当恪守一个中国原则和中美三个联合公报，慎重处理台湾问题。</li><li><strong>商务部</strong>：截至本期整理，没有看到商务部针对“不签署”表态单独作出新回应的报道。</li></ul>
+<p>选题角度：总统不签字，中方仍把反制条件放在“落地实施”上。可以对照 12 月 25 日的表态，看措辞有没有变化，以及 1 月 1 日若自动生效，双方接下来会围绕“生效”还是“实施”展开。</p>
+<p>来源：<a href="https://news.youth.cn/jsxw/202612/t20261228_17036911.htm" target="_blank" rel="noopener">中国青年报客户端</a>｜<a href="https://us.china-embassy.gov.cn/lcbt/wjbfyrbt/202612/t20261228_12087380.htm" target="_blank" rel="noopener">中国驻美国大使馆：12 月 28 日外交部例行记者会实录</a></p></article>
+<h2 id="item-06">【进展】OpenAI 完整 BSD 证明进入独立 Lean 检查：滑铁卢大学鲁宾斯坦的检查截至北京时间 12 月 29 日 07:39 仍在进行，已完成的检查中没有出现内核拒绝</h2>
+<article class="article"><p>此前：12 月 28 日简报报道，OpenAI 在数学仓库补充手稿，宣称证明了完整的 BSD 猜想，补上首项系数，并推广到数域上的阿贝尔簇；当时写的是外界独立核验尚未见报道。12 月 21 日简报报道，MIT 数学家安德鲁·萨瑟兰独立核验了 12 月 19 日那一批关于“秩猜想”的 Lean 证明。</p>
+<p>这次新增：外部数学家已对这批新证明开展独立的 Lean 检查，并公开了进度页面。</p>
+<ul><li><strong>检查对象</strong>：滑铁卢大学迈克尔·鲁宾斯坦（Michael Rubinstein）的页面称，OpenAI 于协调世界时 12 月 27 日 07:10 发布 8 篇手稿（标注日期为 12 月 25 日）及 Lean 4 形式化内容，对应仓库中的 family 387，共列出 11 个 Comparator 挑战命题。</li><li><strong>鲁宾斯坦的进度</strong>：其检查页面在协调世界时 12 月 28 日 23:44（北京时间 12 月 29 日 07:44）仍显示检查进行中。页面称，18108 个模块全部编译通过，0 个错误；11 个挑战与解答的导出文件对，均通过两种比较检查；11 个定理只依赖 Lean 的三个标准公理。仍在进行的检查包括：逐模块内核重放已接受 18085/18108，官方 Comparator 通过 2/11，合并导出文件的内核检查通过 3/6。页面称，已完成的检查中内核拒绝次数为 0，剩余检查预计还需若干小时到一天以上。</li><li><strong>萨瑟兰的进度</strong>：MIT 萨瑟兰的页面最后更新于协调世界时 12 月 27 日 17:27（北京时间 12 月 28 日 01:27），当时 88 项检查中已有 70 项通过，检查仍在进行；四个主要 BSD 挑战当时仍标记为运行中。Latin Times 美国东部时间 12 月 28 日报道称，这些检查中没有失败项。</li><li><strong>边界</strong>：鲁宾斯坦和萨瑟兰都提示，机器检查只能说明证明符合 Lean 中写下的形式化命题；这些命题是否准确表达了 BSD 猜想本身，仍需人工判断。Latin Times 还提到，克雷数学研究所的奖金规则要求成果发表在符合条件的刊物上，之后至少经过两年，并获得数学界广泛接受。</li></ul>
+<p>选题角度：昨天的问题是“有没有人开始查”，今天的问题是“机器检查进行到哪一步”。适合把编译通过、部分检查完成和“数学界接受”分成三层来写，不要写成证明已被确认。</p>
+<p>来源：<a href="https://mrubinst.github.io/openai-bsd-lean-check" target="_blank" rel="noopener">Michael Rubinstein：独立检查页面</a>｜<a href="https://math.uwaterloo.ca/~mrubinst/openai_bsd/" target="_blank" rel="noopener">Michael Rubinstein：说明页</a>｜<a href="https://math.mit.edu/~drew/full-bsd/" target="_blank" rel="noopener">Andrew Sutherland：MIT 核验页面</a>｜<a href="https://www.latintimes.com/openai-claims-full-birch-swinnerton-dyer-proof-603553" target="_blank" rel="noopener">Latin Times</a></p></article>
+<h2 id="item-03">【进展】新加坡警方起诉 Megaspeed：涉嫌串谋非法转移 576 台搭载英伟达芯片的服务器，价值约 1.6184 亿美元；警方称相关案件已起诉 5 人、7 家公司</h2>
+<article class="article"><p>此前：12 月 9 日简报报道，美国司法部追加起诉，指控中国电子企业高管 Shuwei “Sam” Shao 代表新加坡云厂商 Megaspeed 把搭载英伟达芯片的服务器转运中国；12 月 10 日简报报道，Megaspeed 声明称 Shao 不是其员工，也从未授权其代表公司。12 月 19 日简报报道，美国商务部把 Megaspeed 的印尼子公司等 47 个实体列入实体清单。</p>
+<p>这次新增：新加坡警方 12 月 28 日宣布，在本国对 Megaspeed 提出刑事指控。</p>
+<ul><li><strong>指控内容</strong>：TNGlobal 援引新加坡警察部队 12 月 28 日的声明称，Megaspeed International Pte Ltd 被控串谋非法转移 576 台搭载英伟达芯片的服务器，价值约 1.6184 亿美元。公司面临两项依据《1992年贪污、贩毒及其他严重犯罪（犯罪所得没收）法》并结合《刑法典》提出的指控。</li><li><strong>交易链条</strong>：CNBC 报道，检方指控 Megaspeed 在 2024 年与 Aperia International 串谋转移服务器，这些服务器随后由 Aperia International 卖给 Superphi。第一项指控涉及 512 台戴尔 H800 服务器，价值 1.428 亿美元；第二项涉及 64 台华硕 H800 服务器，价值 1904 万美元。新加坡警方称，Aperia 及其关联公司 Aperia Cloud Services (II) 今年早些时候已因购买这些服务器过程中的虚假陈述欺诈被起诉。</li><li><strong>案件规模</strong>：警方称，截至目前，与此案相关的共有 5 名个人和 7 家公司（包括 Megaspeed）被起诉到法院，调查仍在进行。CNBC 称，新加坡当局自 2025 年 2 月起调查 Megaspeed 涉嫌在购买服务器时作出虚假申报；新加坡财政部 12 月 21 日表示，已任命一名审查员调查 Megaspeed 等四家公司的事务。</li><li><strong>性质</strong>：CNBC 援引新加坡亚洲新闻台（CNA）称，这类指控通常用于洗钱案件。若罪名成立，CNBC 称每项指控的最高罚款一般为 100 万新元，或所涉犯罪所得价值的两倍，以较高者为准。这与美国司法部此前关于服务器被转运到中国的指控不是同一案件。</li></ul>
+<p>选题角度：同一家公司，美国查的是芯片有没有流向中国，新加坡起诉的是服务器转移是否涉及犯罪所得。可以梳理两条调查线各自掌握了什么，并说明目前是起诉，不是定罪。</p>
+<p>来源：<a href="https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html" target="_blank" rel="noopener">CNBC</a>｜<a href="https://technode.global/2026/12/28/singapore-charges-megaspeed-over-576-nvidia-chip-servers-worth-162-million-10-words/" target="_blank" rel="noopener">TNGlobal</a></p></article>
+<h2 id="item-05">【进展】银企直联遭攻击事件：乌鲁木齐公安称已有企业出现千万级损失；金蝶、用友此前已提示客户，必要时关闭银企直联支付结算</h2>
+<article class="article"><p>此前：12 月 28 日简报报道，财新称 50 多家第三方支付机构的银企直连业务端口结算账户遭到黑客借助 AI 工具的入侵，个别企业账户资金被盗划数百万元；12 月 27 日多家支付机构证实近日受到攻击。</p>
+<p>这次新增：12 月 28 日的后续报道披露了警方关于损失规模的说法，以及 ERP 厂商和银行此前发出的风险提示。</p>
+<ul><li><strong>损失规模</strong>：21 财经 12 月 28 日 20:56 转载成都商报红星资本局报道。报道援引乌鲁木齐公安 12 月 27 日的发文称，“自 12 月 22 日 18 时至 23 日 11 时，公司对公账户资金发生数百笔非正常业务资金转出，疑似银企直联业务端口遭受网络恶意攻击”，并称已有企业出现千万级损失。</li><li><strong>厂商提示</strong>：报道称，12 月 24 日、25 日，用友与金蝶先后发出风险提示，均建议在未开通网银二次审核前立即关闭银企直联支付结算。金蝶 12 月 25 日向客户下发紧急通知，建议启用网银二次审核、设置收款白名单与交易限额等。第一财经 12 月 28 日报道，金蝶内部人士称上周已紧急通知客户关闭银企互联相关服务器，暂停通过 ERP 系统发起支付指令；该人士称，据其了解，已有数家规模较大的客户被转走数百万元至数千万元资金。报道称，截至发稿，金蝶、用友未就此事进一步回复，也未确认上述金额。</li><li><strong>银行提示</strong>：报道称，泉州银行、杭州银行相继发布风险提示。泉州银行 12 月 25 日提示，近期省内外出现多起企业财务系统被攻击后转移走大笔资金的案件。</li><li><strong>企业应对</strong>：一位知情人士称，某上市公司受到波及，已紧急暂停银行通道的现汇收付业务，具体金额未知。财联社 12 月 28 日报道，金融监管机构及多家银行已向企业发出风险提示；奇安信称，部分企业正在紧急追加网络安全预算。</li></ul>
+<p>选题角度：损失口径从“数百万元”扩展到警方所说的“千万级”，厂商给出的应急办法是先关掉自动支付通道。可以讲企业在等待修复期间，如何在自动化付款和人工复核之间取舍；同时注明“借助 AI”仍主要来自行业人士的说法，金额也有未经厂商确认的部分。</p>
+<p>来源：<a href="https://m.21jingji.com/article/20261228/herald/facd0851c12847f17bd01c4acb14ca41.html" target="_blank" rel="noopener">21 财经：成都商报报道</a>｜<a href="https://finance.sina.com.cn/roll/2026-12-28/doc-inkfshhi5231878.shtml" target="_blank" rel="noopener">新浪财经：第一财经报道</a>｜<a href="https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsxee6087165.shtml" target="_blank" rel="noopener">新浪财经：财联社报道</a></p></article>
+</div>
+<footer>内容来自每日简报整理，供选题与素材使用</footer>
+</body></html>
