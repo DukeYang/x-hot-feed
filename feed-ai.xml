@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>X 热帖精选 · AI</title><link>https://dukeyang.github.io/x-hot-feed/</link><description>X 热帖精选与汽车、AI、机器人每日简报。</description><language>zh-cn</language>
-<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Wed, 30 Dec 2026 23:44:58 +0000</lastBuildDate><ttl>180</ttl>
+<atom:link href="https://dukeyang.github.io/x-hot-feed/feed-ai.xml" rel="self" type="application/rss+xml"/><lastBuildDate>Wed, 30 Dec 2026 23:47:36 +0000</lastBuildDate><ttl>180</ttl>
 <item><title>[AI] 面壁智能 OpenBMB 开放 MiniCPM-o 5.5 权重：35B-A3B 全双工全模态模型，Apache 2.0 许可，可在实时音视频对话中调用工具</title><link>https://i10x.ai/news/minicpm-o-5-5-open-weights-hardware-benchmarks</link><guid isPermaLink="true">https://i10x.ai/news/minicpm-o-5-5-open-weights-hardware-benchmarks</guid><category>AI</category><author>每日简报</author><pubDate>Wed, 30 Dec 2026 00:07:35 +0000</pubDate><description><![CDATA[<p>i10x 12 月 29 日报道，OpenBMB 当天发布 MiniCPM-o 5.5 权重。Hugging Face 模型卡显示，这是一个能看视频、听声音、说话并同时使用工具的模型。报道称，发布发生在托管 API 上线六天之后，模型和代码均为 Apache 2.0，允许商用。</p>
 <ul><li><strong>规格</strong>：报道称，前代 MiniCPM-o 4.5 是基于 Qwen3-8B 的 90 亿参数模型。新版本改为混合专家，总参数 350 亿，每次约激活 30 亿。</li><li><strong>能力</strong>：模型在同一条时间线上切换音频、视频、语音、推理和工具调用，用户可以在工具仍在运行时打断或改口。</li><li><strong>硬件</strong>：OpenBMB 称，Lookahead Expert Scheduling 2.0 等优化把内存占用从 42.4 GiB 降到 7.58 GiB。i10x 指出，这一数字不是下载体积，也不是标准安装的显存需求；其统计的原始 BF16 权重文件约 66.95 GiB。</li></ul>
 <p>选题角度：端侧全双工模型开始把“边看边说”和“边调用工具”放在一起。适合实测它在普通电脑上能不能跑起实时工具调用，而不只看演示里的内存数字。</p>
