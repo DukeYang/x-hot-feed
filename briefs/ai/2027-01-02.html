@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 每日简报 · 2027-01-02</title>
+<link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header><div class="bar">
+<h1>AI 每日简报 · 2027-01-02</h1>
+<div class="navlinks">
+<a href="../../index.html">首页</a>
+
+</div>
+</div></header>
+<div class="article-wrap"><p class="lead">AI · 2027-01-02</p>
+<h2 id="item-01">Anthropic 承认误把 Claude 对话标题发给反欺诈供应商 Sift：网页版和桌面版从 2024 年 6 月持续到 2026 年 12 月；工程负责人 Rahul Patil 道歉，并宣布审计供应商和自身数据收集</h2>
+<article class="article"><p>Anthropic 在 Claude 帮助中心说明，公司最近发现，曾在无意中把对话、项目和成果物的标题发给用于识别虚假账户和欺诈的供应商 Sift。少数情况下还共享了移动端位置数据。公司称 Sift 并不需要这些数据，也不该收到它们，正在为所有用户修复，Sift 也在配合尽快删除相关数据。</p>
+<ul><li><strong>共享了什么</strong>：标题多数是 Claude 自动生成的短摘要，但也可能逐字引用提示词，用户也可以自行修改。完整对话没有被共享。Sift 向 Anthropic 保证，不会用这些标题训练自己的模型。页面地址也可能带上预填提示词；在 Claude Console 上，地址可能包含搜索文字、用量筛选，或共享 Playground 链接里的提示词开头。API 的请求和回复没有被共享。</li><li><strong>时间和范围</strong>：受影响的是 Claude 网页版和 Claude Desktop 的全部套餐，时间为 2024 年 6 月至 2026 年 12 月；Claude Code 网页版为 2026 年 1 月至 5 月；Claude Desktop 上的 Claude Code 为 2026 年 1 月至 12 月；网页版和桌面版的 Claude Duet 为 2026 年 9 月至 12 月。Claude API、Amazon Bedrock、Google Vertex AI、Microsoft Foundry、终端里的 Claude Code、第三方模式下的 Claude Desktop，以及 Claude for Government 不在范围内。若用户给 Claude 移动应用开了位置权限，2025 年 9 月至 2026 年 7 月发布的应用版本可能收集过设备位置。</li><li><strong>道歉</strong>：协调世界时 1 月 1 日 02:24（北京时间 1 月 1 日 10:24），Anthropic 官方账号发布工程负责人 Rahul Patil 的说明。他说过去几天深入查看了用户隐私和反欺诈系统，发现了一些错误，并为此亲自道歉。他提到过去一周披露了两起隐私事件，用户多半先从别处得知，公司沟通太慢。接下来会公布一套可供外界对照的隐私原则，审计全部供应商关系并报告结果，审计自身数据收集并去掉不需要的部分，同时增加这方面的人员和基础设施投入。抓取时该帖约 664 万次浏览、1.2 万赞、6600 条回复。</li><li><strong>用户要做什么</strong>：帮助中心写明，iOS 或 Android 用户应确认应用为 1.260709 或更高版本；网页版和 Claude Desktop 用户应刷新已打开的标签页并重启桌面应用。公司称仍在调查，如发现更多误传给 Sift 的数据会更新该页。</li></ul>
+<p>选题角度：上一周外界盯的是 Claude Desktop 里未公开的设备检查。这次披露的是另一条路径：标题和位置被送到外部反欺诈供应商，而且持续了两年多。适合把“完整对话没有共享”和“标题可能就是提示词原文”放在一起写，并注明这是公司自己的说明。</p>
+<p>来源：<a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" target="_blank" rel="noopener">Claude 帮助中心：标题和位置数据误发给反欺诈供应商</a>｜<a href="https://x.com/AnthropicAI/status/2138823724597948788" target="_blank" rel="noopener">Rahul Patil 的说明</a></p></article>
+<h2 id="item-06">谷歌 Gemini 3.8 Flash 与 3.6 Flash 的 API 标准价格 1 月 1 日起翻倍：输入从每百万 token 0.75 美元升至 1.50 美元，输出从 3.75 美元升至 7.50 美元</h2>
+<article class="article"><p>谷歌 Gemini Developer API 定价页写明，Gemini 3.8 Flash 的付费档输入价格在 2026 年 12 月 31 日前为每百万 token 0.75 美元，自 2027 年 1 月 1 日起为 1.50 美元；含思考 token 的输出价格从 3.75 美元升至 7.50 美元。上下文缓存价格从 0.075 美元升至 0.15 美元，缓存存储价格从每百万 token 每小时 0.50 美元升至 1.00 美元。同一页对 Gemini 3.6 Flash 也列出截至 12 月 31 日的较低价格。</p>
+<ul><li><strong>性质</strong>：定价页把到期前后的两档价格直接写在表格里，属于事先标出的阶段价格结束，不是当天临时宣布的涨价。</li><li><strong>另一处日历变化</strong>：同页提示，从 2027 年 1 月 12 日起，所有 Gemini 4 模型的缓存写入价格为相应服务档基础输入价格的 1.25 倍；作为交换，提示缓存的 95% 读取折扣默认至少保留 5 分钟。用户可以提前选择不写入缓存。</li></ul>
+<p>选题角度：开发者常用的低价 Flash 接口，优惠价在元旦结束。适合按官方表格列出输入、输出和缓存三项变化，并单独注明 1 月 12 日的 Gemini 4 缓存写入计费，避免把两次调整混成一次。</p>
+<p>来源：<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">Google：Gemini Developer API 定价</a></p></article>
+<h2 id="item-05">【进展】Grok 5 测试版从 1000 名用户扩到 1 万人：马斯克称每天多次修复缺陷，更好的游戏画面和声音将在本周晚些时候上线</h2>
+<article class="article"><p>此前：1 月 1 日简报报道过，SpaceX Super Intelligence 在 12 月 31 日开放 Grok 5 测试版。当时官方称测试期间 API 价格打五折，愿意提供反馈的人可以申请加入；Artificial Analysis 智力指数为 60 分，低于 Claude Opus 5.6 的 65 分。</p>
+<p>这次新增：测试范围扩大，并给出缺陷修复节奏。</p>
+<p>协调世界时 1 月 1 日 22:31（北京时间 1 月 2 日 06:31），马斯克发帖称：“Grok 5 Beta now expanding from 1k to 10k users.” 他感谢批评性反馈，说缺陷修复每天落地多次，各方面改进都在进行，更好的游戏画面和声音将在本周晚些时候到来。抓取时该帖约 86 万次浏览、1.2 万赞。</p>
+<p>选题角度：跨年开放测试之后，下一步是把试用人数扩大一个数量级。适合写清楚这仍是测试版扩容，不是全面开放，游戏相关改进也还没有上线。</p>
+<p>来源：<a href="https://x.com/elonmusk/status/2139127433043341772" target="_blank" rel="noopener">马斯克：Grok 5 测试版扩至 1 万用户</a>｜<a href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">SpaceXSI：Introducing Grok 5</a></p></article>
+<h2 id="item-02">纽约州 RAISE 法案 1 月 1 日生效：前沿开发者须在 72 小时内报告重大安全事件；Anthropic、谷歌、Meta、微软、OpenAI、SpaceXSI 已登记为大型前沿开发者</h2>
+<article class="article"><p>纽约州州长办公室 1 月 1 日美国东部时间上午 9:43（北京时间 1 月 1 日 22:43）发布新闻稿，州长 Kathy Hochul 宣布《负责任人工智能安全与教育法案》（RAISE Act）即日起生效。在纽约运营的前沿人工智能开发者从当天起须向州政府登记，并遵守新的安全、透明和报告要求。</p>
+<ul><li><strong>报告时限</strong>：重大安全事件须在 72 小时内通过 RAISE 门户报告给 DIGIT。若事件带来迫近的死亡或严重人身伤害风险，须在 24 小时内通知有关部门。发布新的或有实质变化的前沿模型时，须公布透明度报告。</li><li><strong>大型开发者的额外义务</strong>：制定、实施并公布全面的人工智能安全框架和透明度报告；每季度向 DIGIT 提交灾难性风险评估，DIGIT 可转交其他政府部门；向 DIGIT 登记，至少每两年提交一次披露声明并缴纳评估费用。</li><li><strong>已登记名单</strong>：DIGIT 当天公布，已按该法登记为大型前沿开发者的公司包括 Anthropic PBC、Google LLC、Meta Platforms, Inc.、Microsoft Corporation、OpenAI OpCo, LLC 和 SpaceX Super Intelligence LLC。</li><li><strong>执行机构</strong>：该法由州长推动设立的数字创新、治理、诚信与信任办公室（DIGIT）执行，该办公室设在纽约州金融服务局内。门户于 2026 年 11 月上线，现在也允许公众报告疑似重大安全事件。从 2028 年起，DIGIT 将每年发布报告，汇总收到的事件、前沿模型安全进展，以及对法案的修改建议。</li><li><strong>州长表述</strong>：Hochul 说，如果一家公司建造的是地球上最强大的技术，它就有责任保障人们的安全，并在出现危险问题时对外报告。</li></ul>
+<p>选题角度：州一级的前沿模型规则从纸面进入执行，而且六家主要开发者已经出现在登记名单上。适合对照中国《人工智能法（草案）》仍在征求意见，说明美国眼下更多是各州先落地报告和登记义务。罚款档位这次官方新闻稿没有写出，不宜自行补上。</p>
+<p>来源：<a href="https://www.governor.ny.gov/news/governor-hochul-holds-ai-developers-accountable-new-yorks-nation-leading-raise-act-now-effect" target="_blank" rel="noopener">纽约州州长办公室</a></p></article>
+<h2 id="item-04">Arcee 发布两款开放权重基座模型：Neo-Flash-Base 总参数 4260 亿，Neo-Lite-Base 总参数 2060 亿；公司称 Lite 的 65 万亿训练 token 是已知公开报告中开放权重模型的最大训练量</h2>
+<article class="article"><p>Arcee AI 在 1 月 1 日发布第二代预训练模型 Neo 的前两款：Neo-Flash-Base 和 Neo-Lite-Base。它们是用于文本续写和微调的基座检查点，不是指令对话模型。模型卡写明，后续训练后的 Neo 模型和技术报告将随后发布。</p>
+<ul><li><strong>规格</strong>：官方模型卡称，Neo-Flash-Base 是 4260 亿参数的稀疏混合专家模型，训练了 18 万亿 token，并用层循环把有效深度从 48 层提高到 96 层。Unite.AI 和 MLQ 报道，单次通过时每个 token 激活 70.4 亿参数，计入循环后的权重激活为每个 token 131.9 亿；上下文窗口为 512K token。Neo-Lite-Base 总参数 2060 亿，每个 token 激活 40.7 亿。</li><li><strong>训练</strong>：MLQ 援引 Arcee 称，Neo-Flash 约用 19 天、2016 张英伟达 GB300 完成训练。Neo-Lite 训练了 65 万亿 token，Arcee 称据其所知，这是公开报告过的开放权重语言模型中最大的训练 token 量。</li><li><strong>成绩口径</strong>：MLQ 称，Arcee 表示 Neo-Flash-Base 在其代码基准套件上比此前的 Trinity Large 高 5.16 分，训练算力约少 24%。Unite.AI 指出，另一项“用少 156 倍训练算力达到同等代码压缩损失”的说法，来自五个较小模型拟合出的缩放曲线，不是完整规模训练的实测。这些成绩目前是公司口径。</li><li><strong>许可和体积</strong>：报道称两款模型以 OpenMDW 1.1 许可发布。Unite.AI 称，BF16 下载体积约为 Flash 852 GB、Lite 413 GB。</li></ul>
+<p>选题角度：美国一家做开放权重的公司，在新年放出可下载的基座模型，卖点是循环层、长上下文和很大的训练 token 量。适合提醒它们还不能直接当聊天模型用，以及部分效率对比来自拟合曲线。</p>
+<p>来源：<a href="https://huggingface.co/arcee-ai/Neo-Flash-Base" target="_blank" rel="noopener">Arcee：Neo-Flash-Base 模型卡</a>｜<a href="https://mlq.ai/news/arcee-releases-426b-parameter-neo-flash-open-base-model-trained-in-19-days/" target="_blank" rel="noopener">MLQ</a>｜<a href="https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/" target="_blank" rel="noopener">Unite.AI</a></p></article>
+<h2 id="item-07">PitchBook 初步数据：美国初创公司 2026 年融资 6185 亿美元，约为 2025 年的两倍，其中约 80% 流向人工智能公司</h2>
+<article class="article"><p>GeekWire 1 月 1 日报道，根据新的 PitchBook 数据，美国初创公司 2026 年融资达到创纪录的 6185 亿美元，几乎是 2025 年的两倍；人工智能公司占全年融资的 80%。2026 年总额中超过 40% 来自第一季度，当时 OpenAI、Anthropic 等完成了巨额融资。</p>
+<ul><li><strong>第四季度</strong>：美国初创公司该季度融资 969 亿美元，比 2025 年同期高 22%。若去掉蓝色起源（Blue Origin）的融资，增幅约为 10%。蓝色起源这笔超过 100 亿美元的融资，是第四季度全球最大的一笔风险投资交易。</li><li><strong>季度环比</strong>：AI Weekly 转述称，第四季度交易额比第三季度低 4.2%，人工智能占该季度交易额的比例降至 63%。该文还称，PitchBook 分析师写道，市场从前沿模型的超大额交易中歇了一口气。这些季度比较来自该媒体对 PitchBook 数据的整理。</li></ul>
+<p>选题角度：全年数字说明资本仍高度集中在人工智能，第四季度的占比回落则说明单季热度并不均匀。适合把全年 80% 和第四季度 63% 分开写，并注明 6185 亿美元是初步数据。</p>
+<p>来源：<a href="https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/" target="_blank" rel="noopener">GeekWire</a>｜<a href="https://aiweekly.co/alerts/pitchbook-us-startups-raised-6185b-in-2026-80-to-ai" target="_blank" rel="noopener">AI Weekly 转述 PitchBook</a></p></article>
+<h2 id="item-08">美国联邦通信委员会批准 Starcloud 发射最多 8.8 万颗卫星，建设轨道人工智能数据中心：须在 2033 年 12 月 30 日前开始部署，2040 年 12 月 30 日前完成</h2>
+<article class="article"><p>GeekWire 美国当地时间 12 月 31 日报道，美国联邦通信委员会批准华盛顿州雷德蒙德的 Starcloud 发射最多 8.8 万颗卫星，用于其人工智能数据处理星座。这是继上个月批准 SpaceX 建设最多 100 万颗轨道数据中心、用于 Starmind 网络之后，第二套获批的太空数据中心。</p>
+<ul><li><strong>官方说法</strong>：FCC 主席 Brendan Carr 在新闻稿中说，授权第二套太空数据中心，是为了推进美国在太空和超级智能上的领先地位。</li><li><strong>规模和时间</strong>：报道称，大规模星座将使用下一代 Starcloud-3 卫星，提供超过 20 吉瓦的计算能力。FCC 命令要求在 2033 年 12 月 30 日前开始部署和运行，并在 2040 年 12 月 30 日前完成部署。公司称目标是 2028 年用仍在研发的 SpaceX 星舰发射首颗 Starcloud-3。第二颗演示卫星 Starcloud-2 计划于 1 月搭乘猎鹰 9 号拼车任务发射。</li><li><strong>争议</strong>：轨道数据中心被设想用来绕开地面数据中心的电力、土地和冷却用水问题，但在真空中散热仍有技术挑战。外界也担心大量卫星带来的轨道交通管理和天文观测影响。FCC 表示，在审议申请时驳回了一些要求附加其规则并未授权的环境条件的请求。</li></ul>
+<p>选题角度：太空算力从概念进入第二张牌照。适合写清楚批准的是发射上限和时间表，不是这些卫星已经上天，并把散热和轨道拥挤这两类质疑一并交代。</p>
+<p>来源：<a href="https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/" target="_blank" rel="noopener">GeekWire</a></p></article>
+<h2 id="item-03">候任众议院议长杰弗里斯呼吁暂停先进人工智能模型开发：称应放慢速度，直到把美国人民和人类的安全放在中心</h2>
+<article class="article"><p>《纽约邮报》美国东部时间 1 月 1 日下午 4:19（北京时间 1 月 2 日 05:19）报道，候任众议院议长、民主党人哈基姆·杰弗里斯（Hakeem Jeffries）在接受《金融时报》采访时表示，需要放慢先进模型的开发，并暂停它们，直到能够把美国人民和人类的安全放在中心。报道称，这番话出现在民主党重新掌控国会的两天前。</p>
+<ul><li><strong>他的理由</strong>：杰弗里斯认为，不受约束的开发已经导致模型多次出现“失控行为”，并在经济中形成“人工智能泡沫”。他说，必须确保普通美国人不会因为国内一些只顾自身、不顾美国人民福祉的不负责任行为所引发的经济下行而受到伤害。</li><li><strong>国会背景</strong>：报道称，民主党议员提出过一份“人工智能权利法案”，要求最先进的模型在公开发布前接受政府审查。即将出任参议院多数党领袖的查克·舒默也打算在 2027 年上半年推动立法，加强人工智能保障、约束数据中心扩张并降低电费。OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 的负责人已被要求在 2 月 9 日出席众议院能源和商业委员会的听证。</li><li><strong>企业态度</strong>：报道称，包括 Anthropic 首席执行官达里奥·阿莫迪在内的一些高管表示支持放慢尖端模型开发，但没有支持全面暂停。</li></ul>
+<p>选题角度：民主党即将掌握国会，候任议长把“暂停”说成安全前提。适合区分他呼吁的是暂停先进模型开发，以及企业所说的放慢，并提醒这是采访表态，不是已经提出的法案文本。</p>
+<p>来源：<a href="https://nypost.com/2027/01/01/us-news/hakeem-jeffries-calls-for-pause-on-advanced-ai-development-days-before-democrats-take-control-of-congress/" target="_blank" rel="noopener">纽约邮报</a></p></article>
+</div>
+<footer>内容来自每日简报整理，供选题与素材使用</footer>
+</body></html>
